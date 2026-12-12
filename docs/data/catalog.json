@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-12T11:48:57.676Z",
+  "revisadoEm": "2026-12-12T17:05:28.012Z",
   "alteradoEm": "2026-12-12",
-  "rodada": "Curadoria inicial",
+  "rodada": "Três seleções A2: Aguilar DI de baixo, Fender Bassman DI e Two-Rock limpo com caixa.",
   "items": [
     {
       "id": "t3k-101301",
@@ -213,6 +213,67 @@
       "url": "https://www.tone3000.com/tones/boss-blues-driver-bd-2-pack-5054",
       "adicionadoEm": "2026-12-12",
       "ordem": 11
+    },
+    {
+      "id": "t3k-28183",
+      "titulo": "Aguilar Tone Hammer 700 DI",
+      "marca": "Aguilar",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "stephenlanebass",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Para comparar uma saída DI de cabeçote de baixo com o Ampeg com caixa já presente no Radar.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/aguilar-tone-hammer-28183",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 12
+    },
+    {
+      "id": "t3k-113868",
+      "titulo": "Fender Bassman Silverface 1969 DI",
+      "marca": "Fender",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "drunton",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Duas capturas do canal normal, com ajustes diferentes de graves. Experimente ambas com o mesmo IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/1969-fender-bassman-silverface-drip-edge-normal-ch1-direct-113868",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 13
+    },
+    {
+      "id": "t3k-104093",
+      "titulo": "Two-Rock SSS 100W Clean",
+      "marca": "Two-Rock",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "AmalgamAudio",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Opção limpa para comparar com o Fender: já inclui uma caixa 2×12, então comece sem uma segunda simulação de caixa.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/two-rock-sss-ultimate-clean-104093",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 14
     }
   ]
 }
