@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-12T17:05:28.012Z",
+  "revisadoEm": "2026-12-12T22:58:07.000Z",
   "alteradoEm": "2026-12-12",
-  "rodada": "Três seleções A2: Aguilar DI de baixo, Fender Bassman DI e Two-Rock limpo com caixa.",
+  "rodada": "Dois amplificadores limpos em A2 com caixa: Roland JC-120 para guitarra e Gallien-Krueger 800RB para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -274,6 +274,48 @@
       "url": "https://www.tone3000.com/tones/two-rock-sss-ultimate-clean-104093",
       "adicionadoEm": "2026-12-12",
       "ordem": 14
+    },
+    {
+      "id": "t3k-109746",
+      "titulo": "Roland Jazz Chorus JC-120",
+      "marca": "Roland",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-12",
+      "instrumento": "Guitarra",
+      "criador": "trippinonahole",
+      "nota": "Um limpo transistorizado para comparar com o Two-Rock valvulado. Já inclui os falantes originais; comece sem IR extra.",
+      "url": "https://www.tone3000.com/tones/roland-jazz-chorus-jc-120-109746",
+      "ordem": 15
+    },
+    {
+      "id": "t3k-56782",
+      "titulo": "Gallien-Krueger 800RB com Mesa 8×10",
+      "marca": "Gallien-Krueger",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-12",
+      "instrumento": "Baixo",
+      "criador": "joeformat",
+      "nota": "Alternativa ao Ampeg do catálogo para experimentar o mesmo baixo em dois conjuntos com caixa.",
+      "url": "https://www.tone3000.com/tones/gallien-krueger-800-rb-56782",
+      "ordem": 16
     }
   ]
 }
