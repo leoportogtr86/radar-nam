@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "revisadoEm": "2026-12-12T11:48:57.676Z",
+  "alteradoEm": "2026-12-12",
+  "rodada": "Curadoria inicial",
+  "items": [
+    {
+      "id": "t3k-101301",
+      "titulo": "Soldano SLO-100 ’93",
+      "marca": "Soldano",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "peterlukaszewski",
+      "licenca": "T3K",
+      "arquiteturas": [],
+      "nota": "Dois pontos de partida para comparar borda de saturação e drive com caixa 4×12 V30 já na cadeia.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/soldano-slo-100-93-free-pack-101301",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 1
+    },
+    {
+      "id": "t3k-32988",
+      "titulo": "Fender Twin Reverb Clean",
+      "marca": "Fender",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Não informada",
+      "instrumento": "Guitarra",
+      "criador": "valterolisil",
+      "licenca": "T3K",
+      "arquiteturas": [],
+      "nota": "Comece aqui se procura uma base limpa. A referência consultada não esclarece a cadeia; confirme na fonte.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/fender-twin-clean-32988",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 2
+    },
+    {
+      "id": "t3k-102057",
+      "titulo": "Marshall JCM800 DI",
+      "marca": "Marshall",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "overmort",
+      "licenca": "",
+      "arquiteturas": [],
+      "nota": "Duas opções de JCM800 sem caixa. Use o mesmo IR nas duas se quiser comparar só o amplificador.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/marshall-jcm800-di-102057",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 3
+    },
+    {
+      "id": "t3k-93329",
+      "titulo": "Mesa/Boogie Rectifier Archive DI",
+      "marca": "Mesa/Boogie",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "KTJ Tones / Kenji Suzuki",
+      "licenca": "",
+      "arquiteturas": [],
+      "nota": "Compare Modern, Vintage e Clean com o mesmo IR. Alguns modelos já incluem um Boss SD-1 na frente.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/mesaboogie-dual-rectifier-multi-watt-di-93329",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 4
+    },
+    {
+      "id": "t3k-102575",
+      "titulo": "Vox AC30/6 Top Boost DI",
+      "marca": "Vox",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "Signal Theory Audio",
+      "licenca": "",
+      "arquiteturas": [],
+      "nota": "Captura direta calibrada do AC30/6. Boa opção se você quer escolher a caixa e o microfone pelo seu IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/vox-ac306-top-boost-korg-era-direct-captures-102575",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 5
+    },
+    {
+      "id": "t3k-28202",
+      "titulo": "Ampeg SVT Classic com 6×10",
+      "marca": "Ampeg",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Baixo",
+      "criador": "TONE3000",
+      "licenca": "",
+      "arquiteturas": [],
+      "nota": "Um ponto de partida para baixo: compare os ajustes Ultra Hi e Ultra Lo e as opções de microfonação.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/ampeg-svt-classic-with-6x10-28202",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 6
+    },
+    {
+      "id": "t3k-115002",
+      "titulo": "Peavey 5150 Block Letter + TS9",
+      "marca": "Peavey",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "AmalgamAudio",
+      "licenca": "T3K",
+      "arquiteturas": [],
+      "nota": "Para testar uma base de metal com boost já na cadeia. Comece sem outro IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/peavey-5150-block-letter-boosted-high-gain-115002",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 7
+    },
+    {
+      "id": "t3k-70280",
+      "titulo": "Pack de boosts · TS808 e outros",
+      "marca": "Ibanez",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "Deathblossomaudio",
+      "licenca": "",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Inclui TS808 e pedais de outras marcas. Teste antes de uma captura de amp em vez de usar como rig inteiro.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/boost-pedal-pack-70280",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 8
+    },
+    {
+      "id": "t3k-52578",
+      "titulo": "Orange Rockerverb · pré Live Spice",
+      "marca": "Orange",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Guitarra",
+      "criador": "nono9210",
+      "licenca": "T3K",
+      "arquiteturas": [],
+      "nota": "Pré com vários ajustes de ganho. Não substitui sozinho a cadeia completa de amp e caixa.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/live-spice-orange-rockerverb-preamp-52578",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 9
+    },
+    {
+      "id": "t3k-2711",
+      "titulo": "Hiwatt DR103 + Fane",
+      "marca": "Hiwatt",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "cycle",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Atalho para experimentar o conjunto DR103, falantes Fane e microfone SM57 sem escolher outro IR de saída.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/hiwatt-dr103-fane-speakers-sm57-full-rig-2711",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 10
+    },
+    {
+      "id": "t3k-5054",
+      "titulo": "Boss Blues Driver BD-2 modificado",
+      "marca": "Boss",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "kosmicaudio",
+      "licenca": "",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Cobre do crunch leve à distorção com ajustes de ganho e tonalidade. O exemplar foi modificado; não é referência de fábrica.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/boss-blues-driver-bd-2-pack-5054",
+      "adicionadoEm": "2026-12-12",
+      "ordem": 11
+    }
+  ]
+}

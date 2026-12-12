@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Curadoria independente de capturas NAM por marca, ganho e cadeia de sinal."><title>Radar NAM | Curadoria de capturas</title>
+<link rel="icon" href="./radar.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"></head>
+<body><div class="shell">
+<header><a class="brand" href="./"><img src="./radar.svg" alt="">Radar NAM</a><nav aria-label="Seções"><button id="all" aria-pressed="true">Explorar</button><button id="favorites" aria-pressed="false">Favoritos</button></nav></header>
+<main>
+<section class="intro"><h1>Ache seu próximo timbre.</h1><p>Capturas NAM escolhidas a dedo. Filtre pelo seu setup e abra o original.</p></section>
+<section class="search" aria-label="Buscar e filtrar capturas">
+<label for="query" class="sr">Busque por marca, modelo ou timbre</label>
+<div class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="query" type="search" placeholder="Busque por marca, amp ou timbre" autocomplete="off"></div>
+<div class="filters" id="filters">
+<label>Marca<select id="marca"></select></label><label>Equipamento<select id="tipo"></select></label><label>Ganho<select id="ganhos"></select></label><label>Cadeia<select id="cadeia"></select></label>
+</div>
+<details class="more"><summary>Mais filtros</summary><div class="filters"><label>Instrumento<select id="instrumento"></select></label><label>Arquitetura informada<select id="arquitetura"></select></label><label>Licença informada<select id="licenca"></select></label></div></details>
+</section>
+<section class="results" aria-label="Capturas encontradas">
+<div class="tools"><p id="status" role="status">Carregando a curadoria…</p><div class="sorting"><button id="reset" type="button" hidden>Limpar filtros</button><label for="sort" class="sr">Ordenação</label><select id="sort"><option value="featured">Ordem da curadoria</option><option value="recent">Novas na curadoria</option><option value="name">Nome A–Z</option></select></div></div>
+<div id="cards" class="cards"></div><button id="more" class="more-results" type="button" hidden>Mostrar mais</button>
+</section>
+<details class="guide"><summary>DI ou amp + caixa: qual eu escolho?</summary><p><strong>DI / sem caixa:</strong> use um IR de caixa depois da captura se for ouvir em linha ou fones. <strong>Amp + caixa:</strong> já traz a caixa registrada; comece sem outro IR. <strong>Pré/pedal:</strong> é parte da cadeia, não um rig completo. <strong>Arquitetura:</strong> confirme o suporte do seu loader ao A1, A2 ou variante antes de baixar.</p></details>
+</main>
+<footer><p id="review"></p><p>Curadoria independente, sem afiliação com o <a href="https://www.tone3000.com/">TONE3000</a>. Os modelos, licenças e downloads ficam na fonte. Favoritos ficam neste navegador.</p></footer></div>
+<template id="card"><article><div class="card-top"><span class="source"></span><button type="button" class="bookmark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button></div><h2></h2><p class="tags"></p><p class="note"></p><div class="card-bottom"><span class="credit"></span><a class="origin" target="_blank" rel="noopener noreferrer"><span>Abrir na fonte</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a></div></article></template>
+<script type="module" src="./app.mjs"></script></body></html>
