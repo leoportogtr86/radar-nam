@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-12T22:58:07.000Z",
-  "alteradoEm": "2026-12-12",
-  "rodada": "Dois amplificadores limpos em A2 com caixa: Roland JC-120 para guitarra e Gallien-Krueger 800RB para baixo.",
+  "revisadoEm": "2026-12-13T11:05:03.000Z",
+  "alteradoEm": "2026-12-13",
+  "rodada": "Duas seleções A2: pedal Plumes para guitarra e pré Noble DI para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -316,6 +316,44 @@
       "nota": "Alternativa ao Ampeg do catálogo para experimentar o mesmo baixo em dois conjuntos com caixa.",
       "url": "https://www.tone3000.com/tones/gallien-krueger-800-rb-56782",
       "ordem": 16
+    },
+    {
+      "id": "t3k-109029",
+      "titulo": "EarthQuaker Devices Plumes",
+      "marca": "EarthQuaker Devices",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "tonecast",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-13",
+      "nota": "Para comparar boost e drive sem mudar o restante da cadeia. Use o mesmo amp e a mesma caixa nas duas tentativas.",
+      "url": "https://www.tone3000.com/tones/earthquaker-devices-plumes--109029",
+      "ordem": 17
+    },
+    {
+      "id": "t3k-28182",
+      "titulo": "Noble Bass Preamp DI",
+      "marca": "Noble",
+      "tipo": "Pré-amplificador",
+      "ganhos": [],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "stephenlanebass",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-13",
+      "nota": "Pré valvulado de baixo sem caixa. Compare com o Aguilar DI usando a mesma linha e volumes próximos.",
+      "url": "https://www.tone3000.com/tones/noble-28182",
+      "ordem": 18
     }
   ]
 }
