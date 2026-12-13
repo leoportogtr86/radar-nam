@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-13T11:05:03.000Z",
+  "revisadoEm": "2026-12-13T16:57:08.890Z",
   "alteradoEm": "2026-12-13",
-  "rodada": "Duas seleções A2: pedal Plumes para guitarra e pré Noble DI para baixo.",
+  "rodada": "Duas seleções A2: Peavey Classic 30 com caixa para guitarra e Orange Terror Bass 500 DI para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -354,6 +354,48 @@
       "nota": "Pré valvulado de baixo sem caixa. Compare com o Aguilar DI usando a mesma linha e volumes próximos.",
       "url": "https://www.tone3000.com/tones/noble-28182",
       "ordem": 18
+    },
+    {
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-13",
+      "id": "t3k-72591",
+      "titulo": "Peavey Classic 30 com Blue Marvel",
+      "marca": "Peavey",
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "gene772911",
+      "nota": "Combo com alto-falante de 12 polegadas. Para comparar dois limpos com caixa, use a mesma frase neste Classic 30 e no Roland JC-120, sem IR adicional.",
+      "url": "https://www.tone3000.com/tones/peavey-classic-30-72591",
+      "ordem": 19
+    },
+    {
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-13",
+      "id": "t3k-89162",
+      "titulo": "Orange Terror Bass 500 DI",
+      "marca": "Orange",
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "penskyc",
+      "nota": "Captura pela saída direta com ajustes limpo e saturado. Para ouvir o que muda com a saturação, mantenha a mesma linha de baixo e iguale o volume dos dois ajustes.",
+      "url": "https://www.tone3000.com/tones/orange-terror-bass-500-89162",
+      "ordem": 20
     }
   ]
 }
