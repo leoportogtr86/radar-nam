@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-13T16:57:08.890Z",
+  "revisadoEm": "2026-12-13T22:56:11.730Z",
   "alteradoEm": "2026-12-13",
-  "rodada": "Duas seleções A2: Peavey Classic 30 com caixa para guitarra e Orange Terror Bass 500 DI para baixo.",
+  "rodada": "Duas seleções A2: Fender Princeton limpo para guitarra e Tech 21 VT Bass DI com simulação de caixa para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -396,6 +396,46 @@
       "nota": "Captura pela saída direta com ajustes limpo e saturado. Para ouvir o que muda com a saturação, mantenha a mesma linha de baixo e iguale o volume dos dois ajustes.",
       "url": "https://www.tone3000.com/tones/orange-terror-bass-500-89162",
       "ordem": 20
+    },
+    {
+      "id": "t3k-56351",
+      "titulo": "Fender Princeton Reverb com Celestion 4×10",
+      "marca": "Fender",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "flaviospanker",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Base limpa sem drive nem reverb na captura. Experimente com e sem um reverb seu, mantendo a mesma frase e o mesmo volume.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/princeton-56351",
+      "adicionadoEm": "2026-12-13",
+      "ordem": 21
+    },
+    {
+      "id": "t3k-29290",
+      "titulo": "Tech 21 VT Bass DI com simulação de caixa",
+      "marca": "Tech 21",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "bassgyh",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Cinco ajustes do pedal, todos com a simulação de falante ligada. Compare Flip Top e SVT com a mesma linha antes de adicionar outro IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/tech-21-vt-bass-di-29290",
+      "adicionadoEm": "2026-12-13",
+      "ordem": 22
     }
   ]
 }
