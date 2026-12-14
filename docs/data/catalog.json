@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-14T17:05:24.100Z",
+  "revisadoEm": "2026-12-14T23:00:47.828Z",
   "alteradoEm": "2026-12-14",
-  "rodada": "Duas seleções A2 sem caixa: Friedman BE-100 para explorar o ganho e Markbass Little Mark Tube 800 para comparar baixo com e sem pré e compressão.",
+  "rodada": "Duas seleções A2: combo Supro Super 5 W para guitarra e Ashdown Pro DI limpo ou com drive leve para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -518,6 +518,49 @@
       "nota": "Compare o cabeçote sozinho com a versão que inclui compressor MXR M87 e pré Markbass Vintage. Iguale os volumes antes de alternar.",
       "url": "https://www.tone3000.com/tones/markbass-little-mark-tube-800-60657",
       "ordem": 26
+    },
+    {
+      "id": "t3k-80535",
+      "titulo": "Supro Super 5 W com falante interno",
+      "marca": "Supro",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Médio"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "mrbrown",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-14",
+      "nota": "Combo pequeno em crunch, com a caixa já na captura. Compare com o Laney Cub 10 sem acrescentar IR e nivele as duas saídas.",
+      "url": "https://www.tone3000.com/tones/supro-80535",
+      "ordem": 27
+    },
+    {
+      "id": "t3k-60648",
+      "titulo": "Ashdown Pro DI · limpo e drive leve",
+      "marca": "Ashdown",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "ajiverson16",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-14",
+      "nota": "Compare as duas versões com a mesma linha de baixo e o mesmo nível de saída, para avaliar o drive sem confundir com volume.",
+      "url": "https://www.tone3000.com/tones/ashdown-pro-di-60648",
+      "ordem": 28
     }
   ]
 }
