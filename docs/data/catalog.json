@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-13T22:56:11.730Z",
-  "alteradoEm": "2026-12-13",
-  "rodada": "Duas seleções A2: Fender Princeton limpo para guitarra e Tech 21 VT Bass DI com simulação de caixa para baixo.",
+  "revisadoEm": "2026-12-14T10:57:07.297Z",
+  "alteradoEm": "2026-12-14",
+  "rodada": "Duas seleções A2: Laney Cub 10 com falante original para guitarra e Darkglass B7K com cinco ajustes para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -436,6 +436,47 @@
       "url": "https://www.tone3000.com/tones/tech-21-vt-bass-di-29290",
       "adicionadoEm": "2026-12-13",
       "ordem": 22
+    },
+    {
+      "id": "t3k-67977",
+      "titulo": "Laney Cub 10 com falante original",
+      "marca": "Laney",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "studiosixfresno",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Três posições de ganho usando o falante original e a mesma captação. Nivele as saídas para comparar a resposta à palhetada.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/laney-cub-10-67977",
+      "adicionadoEm": "2026-12-14",
+      "ordem": 23
+    },
+    {
+      "id": "t3k-5319",
+      "titulo": "Darkglass B7K Bass Pack",
+      "marca": "Darkglass",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "ratchetstrapmedia",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Cinco opções, da limpa à distorcida. Compare a limpa e a Heavy primeiro com a mesma linha de baixo e o mesmo volume.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/darkglass-b7k-bass-pack-5319",
+      "adicionadoEm": "2026-12-14",
+      "ordem": 24
     }
   ]
 }
