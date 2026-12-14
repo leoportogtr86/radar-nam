@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-14T10:57:07.297Z",
+  "revisadoEm": "2026-12-14T17:05:24.100Z",
   "alteradoEm": "2026-12-14",
-  "rodada": "Duas seleções A2: Laney Cub 10 com falante original para guitarra e Darkglass B7K com cinco ajustes para baixo.",
+  "rodada": "Duas seleções A2 sem caixa: Friedman BE-100 para explorar o ganho e Markbass Little Mark Tube 800 para comparar baixo com e sem pré e compressão.",
   "items": [
     {
       "id": "t3k-101301",
@@ -477,6 +477,47 @@
       "url": "https://www.tone3000.com/tones/darkglass-b7k-bass-pack-5319",
       "adicionadoEm": "2026-12-14",
       "ordem": 24
+    },
+    {
+      "id": "t3k-72085",
+      "titulo": "Friedman BE-100 · canais BE e HBE",
+      "marca": "Friedman",
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-14",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "Deathblossomaudio",
+      "nota": "Use o mesmo IR e compare BE e HBE na mesma posição de ganho; depois mude apenas o ganho para ouvir o efeito de cada ajuste.",
+      "url": "https://www.tone3000.com/tones/friedman-be-100--72085",
+      "ordem": 25
+    },
+    {
+      "id": "t3k-60657",
+      "titulo": "Markbass Little Mark Tube 800",
+      "marca": "Markbass",
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-14",
+      "ganhos": [],
+      "instrumento": "Baixo",
+      "criador": "ajiverson16",
+      "nota": "Compare o cabeçote sozinho com a versão que inclui compressor MXR M87 e pré Markbass Vintage. Iguale os volumes antes de alternar.",
+      "url": "https://www.tone3000.com/tones/markbass-little-mark-tube-800-60657",
+      "ordem": 26
     }
   ]
 }
