@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-15T17:04:19.375Z",
+  "revisadoEm": "2026-12-15T23:01:08.884Z",
   "alteradoEm": "2026-12-15",
-  "rodada": "Duas seleções A2: Matchless DC30 com drives para guitarra e BASSRIG Super Vintage para baixo, com simulação de caixa separada.",
+  "rodada": "Duas seleções A2 sem caixa: Ceriatone OTS Mini 20 com drive leve para guitarra e EBS Reidmar 750 para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -646,6 +646,46 @@
       "nota": "Use os modelos 01 a 06 para comparar o drive com a mesma EQ e volumes iguais. A simulação de caixa é separada, no modelo 12.",
       "url": "https://www.tone3000.com/tones/origin-effects-bassrig-super-vintage-50264",
       "ordem": 32
+    },
+    {
+      "id": "t3k-2495",
+      "titulo": "Ceriatone OTS Mini 20 · drive leve",
+      "marca": "Ceriatone",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Baixo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "omikl",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "O canal de drive foi capturado com o ganho baixo, sem simulação de caixa. Use a mesma IR em comparações para separar a contribuição do cabeçote.",
+      "url": "https://www.tone3000.com/tones/ceriatone-ots-mini-20-low-gain-drive-channel-2495",
+      "ordem": 33
+    },
+    {
+      "id": "t3k-41569",
+      "titulo": "EBS Reidmar 750 DI",
+      "marca": "EBS",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "gerxxx",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "Captura direta do cabeçote. Compare a saída sem caixa com a mesma gravação passando por uma IR de baixo para ouvir o que a caixa acrescenta.",
+      "url": "https://www.tone3000.com/tones/ebs-41569",
+      "ordem": 34
     }
   ]
 }
