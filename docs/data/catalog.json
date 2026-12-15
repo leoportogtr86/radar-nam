@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-14T23:00:47.828Z",
-  "alteradoEm": "2026-12-14",
-  "rodada": "Duas seleções A2: combo Supro Super 5 W para guitarra e Ashdown Pro DI limpo ou com drive leve para baixo.",
+  "revisadoEm": "2026-12-15T11:04:30.200Z",
+  "alteradoEm": "2026-12-15",
+  "rodada": "Duas seleções A2: Bogner Ecstasy com 4×12 para guitarra e dois ajustes de Sadowsky com Ampeg SGT-DI para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -561,6 +561,50 @@
       "nota": "Compare as duas versões com a mesma linha de baixo e o mesmo nível de saída, para avaliar o drive sem confundir com volume.",
       "url": "https://www.tone3000.com/tones/ashdown-pro-di-60648",
       "ordem": 28
+    },
+    {
+      "id": "t3k-52987",
+      "titulo": "Bogner Ecstasy com 4×12 V30",
+      "marca": "Bogner",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "netovity",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "Compare os canais Clean, Blue e Red com a 4×12 V30 já na captura. Use a mesma frase, iguale os volumes e dispense um IR extra.",
+      "url": "https://www.tone3000.com/tones/bogner-ecstasy-52987",
+      "ordem": 29
+    },
+    {
+      "id": "t3k-77350",
+      "titulo": "Sadowsky Bass Preamp + Ampeg SGT-DI",
+      "marca": "Sadowsky",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "plingubus",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "Dois ajustes da mesma dupla de prés, um com mais médios. Use o mesmo IR nas duas versões para comparar a equalização sem trocar de caixa.",
+      "url": "https://www.tone3000.com/tones/sadowsky-bass-preamp-ampeg-sgt-di-77350",
+      "ordem": 30
     }
   ]
 }
