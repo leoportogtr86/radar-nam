@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-15T11:04:30.200Z",
+  "revisadoEm": "2026-12-15T17:04:19.375Z",
   "alteradoEm": "2026-12-15",
-  "rodada": "Duas seleções A2: Bogner Ecstasy com 4×12 para guitarra e dois ajustes de Sadowsky com Ampeg SGT-DI para baixo.",
+  "rodada": "Duas seleções A2: Matchless DC30 com drives para guitarra e BASSRIG Super Vintage para baixo, com simulação de caixa separada.",
   "items": [
     {
       "id": "t3k-101301",
@@ -605,6 +605,47 @@
       "nota": "Dois ajustes da mesma dupla de prés, um com mais médios. Use o mesmo IR nas duas versões para comparar a equalização sem trocar de caixa.",
       "url": "https://www.tone3000.com/tones/sadowsky-bass-preamp-ampeg-sgt-di-77350",
       "ordem": 30
+    },
+    {
+      "id": "t3k-30213",
+      "titulo": "Matchless DC30 · canal 2 com drives",
+      "marca": "Matchless",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "lde932000",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "Compare as duas versões com Fulldrive 1: uma delas inclui também o Prince of Tone. A caixa já está na captura.",
+      "url": "https://www.tone3000.com/tones/matchless-dc30-channel-2-30213",
+      "ordem": 31
+    },
+    {
+      "id": "t3k-50264",
+      "titulo": "Origin Effects BASSRIG Super Vintage",
+      "marca": "Origin Effects",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "groovybear",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-15",
+      "nota": "Use os modelos 01 a 06 para comparar o drive com a mesma EQ e volumes iguais. A simulação de caixa é separada, no modelo 12.",
+      "url": "https://www.tone3000.com/tones/origin-effects-bassrig-super-vintage-50264",
+      "ordem": 32
     }
   ]
 }
