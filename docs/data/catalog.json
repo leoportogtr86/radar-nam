@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-15T23:01:08.884Z",
-  "alteradoEm": "2026-12-15",
-  "rodada": "Duas seleções A2 sem caixa: Ceriatone OTS Mini 20 com drive leve para guitarra e EBS Reidmar 750 para baixo.",
+  "revisadoEm": "2026-12-16T10:56:55.557Z",
+  "alteradoEm": "2026-12-16",
+  "rodada": "Duas seleções A2: Hiwatt DR103 com fuzz e caixa para guitarra, e Genz Benz GBE 750 direto para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -686,6 +686,48 @@
       "nota": "Captura direta do cabeçote. Compare a saída sem caixa com a mesma gravação passando por uma IR de baixo para ouvir o que a caixa acrescenta.",
       "url": "https://www.tone3000.com/tones/ebs-41569",
       "ordem": 34
+    },
+    {
+      "id": "t3k-112757",
+      "titulo": "Hiwatt DR103 · Big Muff + WEM 4×12",
+      "marca": "Hiwatt",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "mauronaviglio",
+      "nota": "O fuzz e a caixa microfonada já fazem parte da captura. Compare com o Hiwatt sem fuzz do catálogo para ouvir a diferença entre as cadeias, sem acrescentar outra IR.",
+      "url": "https://www.tone3000.com/tones/70s-muff-1974-hiwatt-dr103-wem-4x12-lead-112757",
+      "ordem": 35,
+      "tipo": "Amplificador",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-16"
+    },
+    {
+      "id": "t3k-56273",
+      "titulo": "Genz Benz GBE 750 · direto",
+      "marca": "Genz Benz",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "thebog",
+      "nota": "Três modelos da saída de linha: canal valvulado e combinação valvulado/FET com e sem EQ global. Use a mesma IR para comparar as configurações.",
+      "url": "https://www.tone3000.com/tones/genz-benz-gbe-750-bass-head--56273",
+      "ordem": 36,
+      "tipo": "Amplificador",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-16"
     }
   ]
 }
