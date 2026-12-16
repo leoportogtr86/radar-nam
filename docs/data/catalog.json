@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-16T17:04:47.908Z",
+  "revisadoEm": "2026-12-16T22:56:34.899Z",
   "alteradoEm": "2026-12-16",
-  "rodada": "Duas seleções A2: Dr. Z EZG-50 com caixa 2×12 para guitarra e Aguilar AG Preamp com variações de EQ para baixo.",
+  "rodada": "Duas seleções A2: Bad Cat Black Cat no canal Lead sem caixa e SWR Grand Prix com dez ajustes de pré para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -770,6 +770,46 @@
       "url": "https://www.tone3000.com/tones/aguilar-ag-preamp-118934",
       "adicionadoEm": "2026-12-16",
       "ordem": 38
+    },
+    {
+      "id": "t3k-29630",
+      "titulo": "Bad Cat Black Cat · canal 2 Lead",
+      "marca": "Bad Cat",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "tanasatch",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Captura do cabeçote no canal de lead. Compare duas IRs de caixa mantendo o ganho e o volume do modelo iguais.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/bad-cat-29630",
+      "adicionadoEm": "2026-12-16",
+      "ordem": 39
+    },
+    {
+      "id": "t3k-115029",
+      "titulo": "SWR Grand Prix · dez ajustes de pré",
+      "marca": "SWR",
+      "tipo": "Pré-amplificador",
+      "ganhos": [],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "dawghouse",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Dez ajustes do pré de rack para baixo, sem caixa. Os números dos modelos correspondem aos da demonstração do criador, o que facilita localizar cada ajuste.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/swr-grand-prix-115029",
+      "adicionadoEm": "2026-12-16",
+      "ordem": 40
     }
   ]
 }
