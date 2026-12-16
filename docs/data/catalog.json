@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-16T10:56:55.557Z",
+  "revisadoEm": "2026-12-16T17:04:47.908Z",
   "alteradoEm": "2026-12-16",
-  "rodada": "Duas seleções A2: Hiwatt DR103 com fuzz e caixa para guitarra, e Genz Benz GBE 750 direto para baixo.",
+  "rodada": "Duas seleções A2: Dr. Z EZG-50 com caixa 2×12 para guitarra e Aguilar AG Preamp com variações de EQ para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -728,6 +728,48 @@
       ],
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-16"
+    },
+    {
+      "id": "t3k-107970",
+      "titulo": "Dr. Z EZG-50 · 2×12 aberta",
+      "marca": "Dr. Z",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "lars7990",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "A caixa aberta com dois Celestion já faz parte da captura. Experimente como base limpa para um drive, sem acrescentar outra IR de caixa.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/dr-z-ezg-50-2x12-107970",
+      "adicionadoEm": "2026-12-16",
+      "ordem": 37
+    },
+    {
+      "id": "t3k-118934",
+      "titulo": "Aguilar AG Preamp · Bright e Deep",
+      "marca": "Aguilar",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "spstuiver",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Quatro modelos só variam os modos Bright e Deep, e um quinto tem EQ para slap. Comece pelo Natural e compare os modos com a mesma frase de baixo.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/aguilar-ag-preamp-118934",
+      "adicionadoEm": "2026-12-16",
+      "ordem": 38
     }
   ]
 }
