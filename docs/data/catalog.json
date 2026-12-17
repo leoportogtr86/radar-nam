@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-16T22:56:34.899Z",
-  "alteradoEm": "2026-12-16",
-  "rodada": "Duas seleções A2: Bad Cat Black Cat no canal Lead sem caixa e SWR Grand Prix com dez ajustes de pré para baixo.",
+  "revisadoEm": "2026-12-17T10:58:12.194Z",
+  "alteradoEm": "2026-12-17",
+  "rodada": "Duas seleções A2: Lab Series L5 com caixa e Gallien-Krueger Backline 600 sem caixa.",
   "items": [
     {
       "id": "t3k-101301",
@@ -810,6 +810,47 @@
       "url": "https://www.tone3000.com/tones/swr-grand-prix-115029",
       "adicionadoEm": "2026-12-16",
       "ordem": 40
+    },
+    {
+      "id": "t3k-82613",
+      "titulo": "Lab Series L5 · amp com caixa",
+      "marca": "Lab Series",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "mrbrown",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Uma captura do L5 com a caixa já incluída. Comece sem IR adicional para ouvir esse conjunto isolado.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/lab-series-l5-82613",
+      "adicionadoEm": "2026-12-17",
+      "ordem": 41
+    },
+    {
+      "id": "t3k-5680",
+      "titulo": "Gallien-Krueger Backline 600 · canal Normal",
+      "marca": "Gallien-Krueger",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "markswarbrick",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Projetado para baixo e também usado com guitarra pelo criador. São oito opções do canal Normal, incluindo uma sem pedal e combinações com boost, RAT ou fuzz. Compare usando a mesma IR de caixa.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/gallien-krueger-backline-600-bassguitar-amp-5680",
+      "adicionadoEm": "2026-12-17",
+      "ordem": 42
     }
   ]
 }
