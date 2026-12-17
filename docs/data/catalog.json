@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-17T16:58:23.063Z",
+  "revisadoEm": "2026-12-17T23:03:17.812Z",
   "alteradoEm": "2026-12-17",
-  "rodada": "Duas seleções A2 sem caixa: Traynor YBA-1 com opções de crunch e fuzz, e Trace Elliot AH600SMX para baixo.",
+  "rodada": "Duas seleções A2 para guitarra: Crate Blue Voodoo sem caixa e Supro Black Magick Reverb com caixa em cinco microfones.",
   "items": [
     {
       "id": "t3k-101301",
@@ -894,6 +894,46 @@
       "url": "https://www.tone3000.com/tones/trace-elliot-ah600smx-91538",
       "adicionadoEm": "2026-12-17",
       "ordem": 44
+    },
+    {
+      "tipo": "Amplificador",
+      "instrumento": "Guitarra",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-17",
+      "id": "t3k-30805",
+      "titulo": "Crate Blue Voodoo BV-120H",
+      "marca": "Crate",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "criador": "markswarbrick",
+      "nota": "Compare o canal 2 sozinho e com o boost Dirty Tree usando a mesma IR de caixa e níveis semelhantes.",
+      "url": "https://www.tone3000.com/tones/crate-blue-voodoo-bv-120h-30805",
+      "ordem": 45
+    },
+    {
+      "tipo": "Amplificador",
+      "instrumento": "Guitarra",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-17",
+      "id": "t3k-80891",
+      "titulo": "Supro Black Magick Reverb · cinco microfones",
+      "marca": "Supro",
+      "ganhos": [],
+      "cadeia": "Amp + caixa",
+      "criador": "estudiob23",
+      "nota": "Escolha um mesmo ajuste do amp e alterne entre as capturas com SM57 e Telefunken CU29 para comparar microfones, sem adicionar IR.",
+      "url": "https://www.tone3000.com/tones/supro-black-magick-reverb--80891",
+      "ordem": 46
     }
   ]
 }
