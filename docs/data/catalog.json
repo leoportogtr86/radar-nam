@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-17T10:58:12.194Z",
+  "revisadoEm": "2026-12-17T16:58:23.063Z",
   "alteradoEm": "2026-12-17",
-  "rodada": "Duas seleções A2: Lab Series L5 com caixa e Gallien-Krueger Backline 600 sem caixa.",
+  "rodada": "Duas seleções A2 sem caixa: Traynor YBA-1 com opções de crunch e fuzz, e Trace Elliot AH600SMX para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -851,6 +851,49 @@
       "url": "https://www.tone3000.com/tones/gallien-krueger-backline-600-bassguitar-amp-5680",
       "adicionadoEm": "2026-12-17",
       "ordem": 42
+    },
+    {
+      "id": "t3k-53699",
+      "titulo": "Traynor YBA-1 · crunch e fuzz",
+      "marca": "Traynor",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "gvl33",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Compare o cabeçote sozinho em crunch com versões que incluem fuzz, usando a mesma IR de caixa. A demonstração da fonte usa guitarra.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/traynor-yba-1-53699",
+      "adicionadoEm": "2026-12-17",
+      "ordem": 43
+    },
+    {
+      "id": "t3k-91538",
+      "titulo": "Trace Elliot AH600SMX · valvulado e FET",
+      "marca": "Trace Elliot",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "floatingdino",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Compare as opções diretas com EQ neutro, uma com entrada valvulada e outra com FET, no mesmo volume.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/trace-elliot-ah600smx-91538",
+      "adicionadoEm": "2026-12-17",
+      "ordem": 44
     }
   ]
 }
