@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-17T23:03:17.812Z",
-  "alteradoEm": "2026-12-17",
-  "rodada": "Duas seleções A2 para guitarra: Crate Blue Voodoo sem caixa e Supro Black Magick Reverb com caixa em cinco microfones.",
+  "revisadoEm": "2026-12-18T10:57:21.077Z",
+  "alteradoEm": "2026-12-18",
+  "rodada": "Duas seleções A2 sem caixa: Blackstar Series One em vários canais para guitarra e EBS MicroBass 3 no canal limpo para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -934,6 +934,49 @@
       "nota": "Escolha um mesmo ajuste do amp e alterne entre as capturas com SM57 e Telefunken CU29 para comparar microfones, sem adicionar IR.",
       "url": "https://www.tone3000.com/tones/supro-black-magick-reverb--80891",
       "ordem": 46
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "cadeia": "Direta / sem caixa",
+      "id": "t3k-103604",
+      "titulo": "Blackstar Series One 100 W · vários canais",
+      "marca": "Blackstar",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Alto"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "kn4cvg",
+      "nota": "Doze ajustes do mesmo cabeçote. Para comparar do limpo ao alto ganho, use a mesma IR e iguale o volume entre os canais.",
+      "url": "https://www.tone3000.com/tones/blackstar-series-one-100w-103604",
+      "ordem": 47
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "cadeia": "Direta / sem caixa",
+      "id": "t3k-58369",
+      "titulo": "EBS MicroBass 3 · canal limpo",
+      "marca": "EBS",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "instrumento": "Baixo",
+      "criador": "dejanantovic",
+      "nota": "Pré de baixo pelo canal limpo, com equalização neutra segundo o criador. Útil como referência DI para comparar com um pré que colore mais o sinal.",
+      "url": "https://www.tone3000.com/tones/ebs-microbass-3-58369",
+      "ordem": 48
     }
   ]
 }
