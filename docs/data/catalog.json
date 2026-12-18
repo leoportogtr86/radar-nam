@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-18T10:57:21.077Z",
+  "revisadoEm": "2026-12-18T16:56:36.618Z",
   "alteradoEm": "2026-12-18",
-  "rodada": "Duas seleções A2 sem caixa: Blackstar Series One em vários canais para guitarra e EBS MicroBass 3 no canal limpo para baixo.",
+  "rodada": "Duas seleções A2: Morgan AC20 Deluxe com caixa para guitarra e Prolude Brick D750 direto para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -977,6 +977,46 @@
       "nota": "Pré de baixo pelo canal limpo, com equalização neutra segundo o criador. Útil como referência DI para comparar com um pré que colore mais o sinal.",
       "url": "https://www.tone3000.com/tones/ebs-microbass-3-58369",
       "ordem": 48
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "tipo": "Amplificador",
+      "id": "t3k-105507",
+      "titulo": "Morgan AC20 Deluxe · EF86 com caixa",
+      "marca": "Morgan",
+      "ganhos": [
+        "Médio"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "analog",
+      "nota": "A página lista três modelos com caixa, incluindo um crunch 2×12 e uma combinação com Morgan OD em 1×12. Compare sem somar outra IR; a coleção completa é separada.",
+      "url": "https://www.tone3000.com/tones/morgan-ac20-deluxe-105507",
+      "ordem": 49
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "tipo": "Amplificador",
+      "id": "t3k-102886",
+      "titulo": "Prolude Brick D750 · DI",
+      "marca": "Prolude",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "repabass",
+      "nota": "Captura da saída DI do cabeçote, com os controles nas posições neutras indicadas pelo criador. Compare com outro pré de baixo usando níveis equivalentes, com ou sem a mesma IR.",
+      "url": "https://www.tone3000.com/tones/prolude-brick-d750-102886",
+      "ordem": 50
     }
   ]
 }
