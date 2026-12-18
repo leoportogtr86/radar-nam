@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-18T16:56:36.618Z",
+  "revisadoEm": "2026-12-18T22:57:19.039Z",
   "alteradoEm": "2026-12-18",
-  "rodada": "Duas seleções A2: Morgan AC20 Deluxe com caixa para guitarra e Prolude Brick D750 direto para baixo.",
+  "rodada": "Duas seleções A2 sem caixa: Magnatone Twilighter em limpo e crunch para guitarra e Hartke LH1000 direto para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1017,6 +1017,49 @@
       "nota": "Captura da saída DI do cabeçote, com os controles nas posições neutras indicadas pelo criador. Compare com outro pré de baixo usando níveis equivalentes, com ou sem a mesma IR.",
       "url": "https://www.tone3000.com/tones/prolude-brick-d750-102886",
       "ordem": 50
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "tipo": "Amplificador",
+      "cadeia": "Sem caixa",
+      "id": "t3k-95201",
+      "titulo": "Magnatone Twilighter · limpo e crunch",
+      "marca": "Magnatone",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "mspoun",
+      "nota": "Dois ajustes do mesmo Twilighter de 22 W. Use a mesma IR nos dois para comparar a passagem do limpo ao crunch sem trocar a caixa.",
+      "url": "https://www.tone3000.com/tones/magnatone-twilighter--95201",
+      "ordem": 51
+    },
+    {
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-18",
+      "tipo": "Amplificador",
+      "cadeia": "Sem caixa",
+      "id": "t3k-66450",
+      "titulo": "Hartke LH1000 · DI limpo",
+      "marca": "Hartke",
+      "ganhos": [
+        "Limpo"
+      ],
+      "instrumento": "Baixo",
+      "criador": "jorgeosoriobreton",
+      "nota": "Captura direta do cabeçote, com equalização descrita como neutra pelo criador. A página também liga a uma captura do mesmo modelo com caixa HyDrive 4×10.",
+      "url": "https://www.tone3000.com/tones/hartke-lh1000-amphead-66450",
+      "ordem": 52
     }
   ]
 }
