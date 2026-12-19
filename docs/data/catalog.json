@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-19T17:00:05.126Z",
+  "revisadoEm": "2026-12-19T22:56:42.412Z",
   "alteradoEm": "2026-12-19",
-  "rodada": "Dois NAM A2 com caixa: Laney Ironheart 120 para guitarra e Orange AD200 para baixo. Três links existentes conferidos.",
+  "rodada": "Matchless HC-30 A2 sem caixa: sete ajustes de guitarra, do limpo aos modelos com drive. Três links existentes conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1143,6 +1143,28 @@
       "nota": "Dois modelos com caixa, identificados como AD200 e AD200 MK3. A página não especifica o ganho dos dois; compare a mesma linha de baixo com os volumes igualados.",
       "url": "https://www.tone3000.com/tones/orange-ad-200-107008",
       "ordem": 56
+    },
+    {
+      "id": "t3k-57882",
+      "titulo": "Matchless HC-30 · sete ajustes sem caixa",
+      "marca": "Matchless",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "henriquemarcosaugusto03",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Compare o modelo limpo, o início de saturação e as versões com pedais usando o mesmo IR de caixa. A captura é só do cabeçote.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/matchless-head-57882",
+      "adicionadoEm": "2026-12-19",
+      "ordem": 57
     }
   ]
 }
