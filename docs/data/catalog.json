@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-19T10:57:57.503Z",
+  "revisadoEm": "2026-12-19T17:00:05.126Z",
   "alteradoEm": "2026-12-19",
-  "rodada": "Duas seleções A2 diretas: Bad Cat Cub V para guitarra e Gallien-Krueger 2001RB em limpo e saturado para baixo.",
+  "rodada": "Dois NAM A2 com caixa: Laney Ironheart 120 para guitarra e Orange AD200 para baixo. Três links existentes conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1103,6 +1103,46 @@
       "nota": "Dois ajustes da saída DI inspirados no equipamento de Justin Chancellor. Comece pelo limpo e iguale o volume antes de comparar com o saturado.",
       "url": "https://www.tone3000.com/tones/tool-bass-justin-chancellor-cleandirty-gallien-krueger-2001rb-108467",
       "ordem": 54
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Amp + caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-19",
+      "id": "t3k-115385",
+      "titulo": "Laney Ironheart 120 · alto ganho com 2×12",
+      "marca": "Laney",
+      "ganhos": [
+        "Alto"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "angusborgan",
+      "nota": "Um ajuste de alto ganho com caixa Laney 2×12 e falantes Vintage 30. Comece com a simulação de caixa desligada: ela já está na captura.",
+      "url": "https://www.tone3000.com/tones/laney-ironheart-high-gain-115385",
+      "ordem": 55
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Amp + caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-19",
+      "id": "t3k-107008",
+      "titulo": "Orange AD200 · baixo com caixa",
+      "marca": "Orange",
+      "ganhos": [],
+      "instrumento": "Baixo",
+      "criador": "dudubxt",
+      "nota": "Dois modelos com caixa, identificados como AD200 e AD200 MK3. A página não especifica o ganho dos dois; compare a mesma linha de baixo com os volumes igualados.",
+      "url": "https://www.tone3000.com/tones/orange-ad-200-107008",
+      "ordem": 56
     }
   ]
 }
