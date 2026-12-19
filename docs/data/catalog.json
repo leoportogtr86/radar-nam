@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-18T22:57:19.039Z",
-  "alteradoEm": "2026-12-18",
-  "rodada": "Duas seleções A2 sem caixa: Magnatone Twilighter em limpo e crunch para guitarra e Hartke LH1000 direto para baixo.",
+  "revisadoEm": "2026-12-19T10:57:57.503Z",
+  "alteradoEm": "2026-12-19",
+  "rodada": "Duas seleções A2 diretas: Bad Cat Cub V para guitarra e Gallien-Krueger 2001RB em limpo e saturado para baixo.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1060,6 +1060,49 @@
       "nota": "Captura direta do cabeçote, com equalização descrita como neutra pelo criador. A página também liga a uma captura do mesmo modelo com caixa HyDrive 4×10.",
       "url": "https://www.tone3000.com/tones/hartke-lh1000-amphead-66450",
       "ordem": 52
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-19",
+      "id": "t3k-124315",
+      "titulo": "Bad Cat Cub V Handwired · breakup e crunch",
+      "marca": "Bad Cat",
+      "ganhos": [
+        "Médio"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "passionfortone",
+      "nota": "Três ajustes diretos do Cub V, incluindo um no limiar da saturação e outro com crunch e EF86. Use a mesma IR para comparar os três.",
+      "url": "https://www.tone3000.com/tones/bad-cat-cub-v-handwired-el84-passion-for-tone-free-nam-a2-124315",
+      "ordem": 53
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-19",
+      "id": "t3k-108467",
+      "titulo": "Gallien-Krueger 2001RB · limpo e saturado",
+      "marca": "Gallien-Krueger",
+      "ganhos": [
+        "Limpo",
+        "Alto"
+      ],
+      "instrumento": "Baixo",
+      "criador": "swclones",
+      "nota": "Dois ajustes da saída DI inspirados no equipamento de Justin Chancellor. Comece pelo limpo e iguale o volume antes de comparar com o saturado.",
+      "url": "https://www.tone3000.com/tones/tool-bass-justin-chancellor-cleandirty-gallien-krueger-2001rb-108467",
+      "ordem": 54
     }
   ]
 }
