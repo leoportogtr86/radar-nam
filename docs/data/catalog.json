@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-19T22:56:42.412Z",
-  "alteradoEm": "2026-12-19",
-  "rodada": "Matchless HC-30 A2 sem caixa: sete ajustes de guitarra, do limpo aos modelos com drive. Três links existentes conferidos.",
+  "revisadoEm": "2026-12-20T11:03:42.082Z",
+  "alteradoEm": "2026-12-20",
+  "rodada": "Dois cabeçotes A2 sem caixa: Eden E300T para baixo e Hiwatt DR103 para guitarra. Dois links existentes conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1165,6 +1165,47 @@
       "url": "https://www.tone3000.com/tones/matchless-head-57882",
       "adicionadoEm": "2026-12-19",
       "ordem": 57
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "id": "t3k-39392",
+      "titulo": "Eden E300T · cinco ajustes de EQ",
+      "marca": "Eden",
+      "ganhos": [],
+      "instrumento": "Baixo",
+      "criador": "necrogoat",
+      "nota": "Comece pelo ajuste Flat e compare os outros quatro com a mesma linha de baixo. O cabeçote foi capturado com carga, sem caixa.",
+      "url": "https://www.tone3000.com/tones/eden-bass-39392",
+      "ordem": 58
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "id": "t3k-6233",
+      "titulo": "Hiwatt Custom 100 DR103 · cabeçote de 1974",
+      "marca": "Hiwatt",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "instrumento": "Guitarra",
+      "criador": "daweed",
+      "nota": "Há opções em diferentes volumes, com canais ligados entre si e com boost. Use o mesmo IR ao comparar os ajustes do cabeçote.",
+      "url": "https://www.tone3000.com/tones/hiwatt-custom-100-dr-103-1974-6233",
+      "ordem": 59
     }
   ]
 }
