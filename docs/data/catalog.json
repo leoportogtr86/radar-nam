@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-20T17:00:35.602Z",
+  "revisadoEm": "2026-12-20T23:06:09.262Z",
   "alteradoEm": "2026-12-20",
-  "rodada": "Dois cabeçotes A2 sem caixa: Music Man 212HD One Thirty e Sunn Model T. Links do Eden E300T e Hiwatt DR103 conferidos.",
+  "rodada": "Três seleções A2 sem caixa: Victory V40 pelo send, Mesa/Boogie Subway DI para baixo e Diezel VH4 de alto ganho. Links Music Man e Sunn conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1244,6 +1244,70 @@
       "nota": "Captura do cabeçote sem caixa, com os controles no 7. Experimente o mesmo riff com dois IRs de caixa para isolar a diferença entre eles.",
       "url": "https://www.tone3000.com/tones/sunn-model-t-of-doom-head-only-38567",
       "ordem": 61
+    },
+    {
+      "id": "t3k-77601",
+      "titulo": "Victory V40 · pré pelo send",
+      "marca": "Victory",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Guitarra",
+      "criador": "alkisotto",
+      "nota": "Oito ajustes de volume, voicing e Mid Kick, capturados no send. Não incluem a potência do amplificador nem a caixa.",
+      "url": "https://www.tone3000.com/tones/victory-v40-2020-77601",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "ordem": 62
+    },
+    {
+      "id": "t3k-32641",
+      "titulo": "Mesa/Boogie Subway Bass DI · dois ajustes de pré",
+      "marca": "Mesa/Boogie",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "plingubus",
+      "nota": "Dois ajustes do pré com equalizações diferentes. O autor usou um IR para ouvir enquanto regulava, mas esse IR não faz parte das capturas.",
+      "url": "https://www.tone3000.com/tones/mesa-boogie-subway-bass-di-preamp-32641",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "ordem": 63
+    },
+    {
+      "id": "t3k-64084",
+      "titulo": "Diezel VH4 · cabeçote de alto ganho",
+      "marca": "Diezel",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "noamp",
+      "nota": "Versão de alto ganho sem caixa. A página também aponta para uma captura de cadeia completa separada; use a versão sem caixa para escolher seu próprio IR.",
+      "url": "https://www.tone3000.com/tones/diezel-vh4-amp-head-64084",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "ordem": 64
     }
   ]
 }
