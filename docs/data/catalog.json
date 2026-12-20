@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-20T11:03:42.082Z",
+  "revisadoEm": "2026-12-20T17:00:35.602Z",
   "alteradoEm": "2026-12-20",
-  "rodada": "Dois cabeçotes A2 sem caixa: Eden E300T para baixo e Hiwatt DR103 para guitarra. Dois links existentes conferidos.",
+  "rodada": "Dois cabeçotes A2 sem caixa: Music Man 212HD One Thirty e Sunn Model T. Links do Eden E300T e Hiwatt DR103 conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1206,6 +1206,44 @@
       "nota": "Há opções em diferentes volumes, com canais ligados entre si e com boost. Use o mesmo IR ao comparar os ajustes do cabeçote.",
       "url": "https://www.tone3000.com/tones/hiwatt-custom-100-dr-103-1974-6233",
       "ordem": 59
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "instrumento": "Guitarra",
+      "ganhos": [],
+      "id": "t3k-96595",
+      "titulo": "Music Man 212HD One Thirty · entradas Low e High",
+      "marca": "Music Man",
+      "criador": "metalforge",
+      "nota": "Sete ajustes sem caixa, variando a entrada e o volume. Compare Low e High com o mesmo IR e níveis de saída iguais.",
+      "url": "https://www.tone3000.com/tones/music-man-212hd-one-thirty-96595",
+      "ordem": 60
+    },
+    {
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-20",
+      "instrumento": "Guitarra",
+      "ganhos": [],
+      "id": "t3k-38567",
+      "titulo": "Sunn Model T · ajuste no 7",
+      "marca": "Sunn",
+      "criador": "anthonygaroutte",
+      "nota": "Captura do cabeçote sem caixa, com os controles no 7. Experimente o mesmo riff com dois IRs de caixa para isolar a diferença entre eles.",
+      "url": "https://www.tone3000.com/tones/sunn-model-t-of-doom-head-only-38567",
+      "ordem": 61
     }
   ]
 }
