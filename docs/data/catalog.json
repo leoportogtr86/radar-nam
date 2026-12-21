@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-21T17:06:10.976Z",
+  "revisadoEm": "2026-12-21T23:04:48.811Z",
   "alteradoEm": "2026-12-21",
-  "rodada": "Duas seleções A2: cabeçote Cornford Hellcat para guitarra e drive multibanda Ashdown Triple Shot para baixo. Links do Classic 30 e SVT-4 Pro conferidos.",
+  "rodada": "Carvin Legacy II A2 sem caixa adicionado, com quatro ajustes para guitarra. Links do Cornford Hellcat e Ashdown Triple Shot conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1390,6 +1390,27 @@
       "nota": "Oito regulagens de um drive multibanda para baixo. Compare a saturação concentrada nos graves com uma regulagem que enfatiza os agudos, mantendo o mesmo amp e volume.",
       "url": "https://www.tone3000.com/tones/ashdown-triple-shot-30523",
       "ordem": 68
+    },
+    {
+      "id": "t3k-107779",
+      "titulo": "Carvin Legacy II · quatro ajustes sem caixa",
+      "marca": "Carvin",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "tonerd",
+      "nota": "Quatro modelos do cabeçote, com caixa e versões com boost listadas separadamente na fonte. Use o mesmo IR ao alternar entre os quatro ajustes para comparar o amplificador.",
+      "url": "https://www.tone3000.com/tones/carvin-legacy-ii-107779",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-21",
+      "ordem": 69
     }
   ]
 }
