@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-21T11:00:58.769Z",
+  "revisadoEm": "2026-12-21T17:06:10.976Z",
   "alteradoEm": "2026-12-21",
-  "rodada": "Duas seleções A2 sem caixa: Peavey Classic 30 para guitarra e Ampeg SVT-4 Pro para baixo. Links do Victory V40 e Diezel VH4 revisados.",
+  "rodada": "Duas seleções A2: cabeçote Cornford Hellcat para guitarra e drive multibanda Ashdown Triple Shot para baixo. Links do Classic 30 e SVT-4 Pro conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1352,6 +1352,44 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-21",
       "ordem": 66
+    },
+    {
+      "ganhos": [],
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-21",
+      "id": "t3k-30619",
+      "titulo": "Cornford Hellcat · Modern e Vintage sem caixa",
+      "marca": "Cornford",
+      "tipo": "Amplificador",
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "oraclesound",
+      "nota": "Quatro combinações de canal Modern/Vintage e entrada alta/baixa, todas com os controles ao meio. Use o mesmo IR nas quatro para comparar apenas o cabeçote.",
+      "url": "https://www.tone3000.com/tones/cornford-hellcat-30619",
+      "ordem": 67
+    },
+    {
+      "ganhos": [],
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-21",
+      "id": "t3k-30523",
+      "titulo": "Ashdown Triple Shot · drive multibanda",
+      "marca": "Ashdown",
+      "tipo": "Pedal",
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "funkebass",
+      "nota": "Oito regulagens de um drive multibanda para baixo. Compare a saturação concentrada nos graves com uma regulagem que enfatiza os agudos, mantendo o mesmo amp e volume.",
+      "url": "https://www.tone3000.com/tones/ashdown-triple-shot-30523",
+      "ordem": 68
     }
   ]
 }
