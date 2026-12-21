@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-20T23:06:09.262Z",
-  "alteradoEm": "2026-12-20",
-  "rodada": "Três seleções A2 sem caixa: Victory V40 pelo send, Mesa/Boogie Subway DI para baixo e Diezel VH4 de alto ganho. Links Music Man e Sunn conferidos.",
+  "revisadoEm": "2026-12-21T11:00:58.769Z",
+  "alteradoEm": "2026-12-21",
+  "rodada": "Duas seleções A2 sem caixa: Peavey Classic 30 para guitarra e Ampeg SVT-4 Pro para baixo. Links do Victory V40 e Diezel VH4 revisados.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1308,6 +1308,50 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-20",
       "ordem": 64
+    },
+    {
+      "id": "t3k-28906",
+      "titulo": "Peavey Classic 30 · limpo e drive sem caixa",
+      "marca": "Peavey",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "romanrecords",
+      "nota": "Quatro ajustes: compare o canal limpo com e sem Boss OD-3 e o overdrive com e sem Tube Screamer TS-9. Esta seleção é separada da captura com alto-falante Blue Marvel.",
+      "url": "https://www.tone3000.com/tones/peavey-classic-30-28906",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-21",
+      "ordem": 65
+    },
+    {
+      "id": "t3k-64094",
+      "titulo": "Ampeg SVT-4 Pro · limpo e saturado sem caixa",
+      "marca": "Ampeg",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "noamp",
+      "nota": "Duas capturas do cabeçote, uma limpa e outra saturada. A versão de cadeia completa está em outra página; aqui você pode escolher a caixa ou o IR.",
+      "url": "https://www.tone3000.com/tones/ampeg-svt-4-pro-amp-head-64094",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-21",
+      "ordem": 66
     }
   ]
 }
