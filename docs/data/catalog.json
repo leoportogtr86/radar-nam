@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-21T23:04:48.811Z",
-  "alteradoEm": "2026-12-21",
-  "rodada": "Carvin Legacy II A2 sem caixa adicionado, com quatro ajustes para guitarra. Links do Cornford Hellcat e Ashdown Triple Shot conferidos.",
+  "revisadoEm": "2026-12-22T11:02:30.142Z",
+  "alteradoEm": "2026-12-22",
+  "rodada": "Duas seleções A2: Laboga Alligator 50W sem caixa com seis ajustes e Tech 21 Red Ripper para baixo. Links do Carvin Legacy II e Ashdown Triple Shot conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1411,6 +1411,50 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-21",
       "ordem": 69
+    },
+    {
+      "id": "t3k-113495",
+      "titulo": "Laboga Alligator 50W · seis ajustes sem caixa",
+      "marca": "Laboga",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "weirdponystudio",
+      "nota": "Três níveis de ganho, cada um com e sem Tube Screamer TS9. Escolha um IR só e compare os pares antes de mudar a caixa; há uma versão com caixa na página vinculada da fonte.",
+      "url": "https://www.tone3000.com/tones/laboga-alligator-50w-no-cab-113495",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 70
+    },
+    {
+      "id": "t3k-30527",
+      "titulo": "Tech 21 Red Ripper · fuzz para baixo",
+      "marca": "Tech 21",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "funkebass",
+      "nota": "Cinco posições fixas dos controles de saturação e RIP. Experimente com uma linha de baixo simples, alternando as capturas para identificar quais ajustes preservam melhor a definição de cada nota.",
+      "url": "https://www.tone3000.com/tones/tech-21-red-ripper-30527",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 71
     }
   ]
 }
