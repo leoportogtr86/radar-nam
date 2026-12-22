@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-22T16:56:33.592Z",
+  "revisadoEm": "2026-12-22T22:58:38.593Z",
   "alteradoEm": "2026-12-22",
-  "rodada": "Duas seleções A2 sem caixa: Hughes & Kettner TriAmp Mk1 com oito ajustes e Phil Jones Bass BG-450 pela DI pré-EQ. Links do Laboga Alligator e Red Ripper conferidos.",
+  "rodada": "Duas seleções A2: Bad Cat Jet Black com caixa e Sushi Box FX Mayday, pré de baixo. Links do TriAmp Mk1 e Phil Jones BG-450 conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1497,6 +1497,49 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-22",
       "ordem": 73
+    },
+    {
+      "id": "t3k-124794",
+      "titulo": "Bad Cat Jet Black · canal 2 com caixa",
+      "marca": "Bad Cat",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "willnacar",
+      "nota": "Quatro capturas do segundo canal, em dois níveis de ganho com ou sem o pedal GT OD. Como o próprio alto-falante foi microfonado, experimente sem IR externo.",
+      "url": "https://www.tone3000.com/tones/bad-cat-jet-black-joey-z-124794",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 74
+    },
+    {
+      "id": "t3k-115297",
+      "titulo": "Sushi Box FX Mayday · pré valvulado de baixo",
+      "marca": "Sushi Box FX",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "Dawghouse",
+      "nota": "Dez regulagens distintas dos quatro controles de EQ. Comece pela primeira, com equalização neutra, e compare as restantes com a mesma linha de baixo.",
+      "url": "https://www.tone3000.com/tones/sushi-box-fx-mayday-115297",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 75
     }
   ]
 }
