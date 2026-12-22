@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-22T11:02:30.142Z",
+  "revisadoEm": "2026-12-22T16:56:33.592Z",
   "alteradoEm": "2026-12-22",
-  "rodada": "Duas seleções A2: Laboga Alligator 50W sem caixa com seis ajustes e Tech 21 Red Ripper para baixo. Links do Carvin Legacy II e Ashdown Triple Shot conferidos.",
+  "rodada": "Duas seleções A2 sem caixa: Hughes & Kettner TriAmp Mk1 com oito ajustes e Phil Jones Bass BG-450 pela DI pré-EQ. Links do Laboga Alligator e Red Ripper conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1455,6 +1455,48 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-22",
       "ordem": 71
+    },
+    {
+      "id": "t3k-119756",
+      "titulo": "Hughes & Kettner TriAmp Mk1 · seis canais sem caixa",
+      "marca": "Hughes & Kettner",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "ericthebullet",
+      "nota": "Oito modelos abrangendo os seis canais e duas posições diferentes de master no terceiro pré-amplificador. Compare mantendo o mesmo IR para perceber a diferença entre os canais.",
+      "url": "https://www.tone3000.com/tones/hughes-kettner-triamp-mk1-ericthebllet-119756",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 72
+    },
+    {
+      "id": "t3k-77658",
+      "titulo": "Phil Jones Bass Compact Plus BG-450 · DI pré-EQ",
+      "marca": "Phil Jones Bass",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "aimot",
+      "nota": "Duas capturas da saída direta anterior à equalização, com as opções de entrada ativa e passiva. Compare com o mesmo baixo e volume de saída antes de escolher o modelo.",
+      "url": "https://www.tone3000.com/tones/phil-jones-bass-compact-plus-bg-450-di-out-77658",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-22",
+      "ordem": 73
     }
   ]
 }
