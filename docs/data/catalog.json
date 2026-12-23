@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-22T22:58:38.593Z",
-  "alteradoEm": "2026-12-22",
-  "rodada": "Duas seleções A2: Bad Cat Jet Black com caixa e Sushi Box FX Mayday, pré de baixo. Links do TriAmp Mk1 e Phil Jones BG-450 conferidos.",
+  "revisadoEm": "2026-12-23T11:06:13.565Z",
+  "alteradoEm": "2026-12-23",
+  "rodada": "Duas marcas novas na curadoria A2: Nobels ODR-1 em duas versões e Warwick Gnome pela DI pós-EQ em cinco ajustes. Links do Jet Black e Mayday conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1540,6 +1540,46 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-22",
       "ordem": 75
+    },
+    {
+      "id": "t3k-40311",
+      "titulo": "Nobels ODR-1 · normal e corte de graves",
+      "marca": "Nobels",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "modernroyaljams",
+      "nota": "Duas versões do overdrive, com graves preservados ou atenuados. Compare ambas antes da mesma captura de amplificador, mantendo o volume de saída equivalente.",
+      "url": "https://www.tone3000.com/tones/nobels-odr-1-40311",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-23",
+      "ordem": 76
+    },
+    {
+      "id": "t3k-69287",
+      "titulo": "Warwick Gnome · DI de baixo pós-EQ",
+      "marca": "Warwick",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "thebedroomrocker",
+      "nota": "Cinco versões A2 do cabeçote compacto, incluindo quatro curvas de equalização e uma regulagem adicional de ganho com EQ neutro. Compare as curvas com a mesma frase de baixo.",
+      "url": "https://www.tone3000.com/tones/warwick-gnome-bass-amp-head-di-69287",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-23",
+      "ordem": 77
     }
   ]
 }
