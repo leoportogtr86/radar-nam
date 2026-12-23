@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-23T11:06:13.565Z",
+  "revisadoEm": "2026-12-23T16:59:44.526Z",
   "alteradoEm": "2026-12-23",
-  "rodada": "Duas marcas novas na curadoria A2: Nobels ODR-1 em duas versões e Warwick Gnome pela DI pós-EQ em cinco ajustes. Links do Jet Black e Mayday conferidos.",
+  "rodada": "Duas seleções A2 sem caixa: ENGL E570 com sete regulagens de pré e TC Electronic BH500 de baixo pela saída XLR. Nobels ODR-1 e Warwick Gnome conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1580,6 +1580,53 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-23",
       "ordem": 77
+    },
+    {
+      "id": "t3k-96005",
+      "titulo": "ENGL E570 · pré-amplificador de rack",
+      "marca": "ENGL",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Guitarra",
+      "criador": "maolan",
+      "nota": "Sete regulagens A2 do pré de rack, incluindo limpos, crunch e dois canais lead. Use uma mesma simulação de caixa ao comparar os estágios de saturação.",
+      "url": "https://www.tone3000.com/tones/engl-e570-96005",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-23",
+      "ordem": 78
+    },
+    {
+      "id": "t3k-92097",
+      "titulo": "TC Electronic BH500 · baixo pela saída XLR",
+      "marca": "TC Electronic",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "scottvincent",
+      "nota": "Três capturas diretas A2, do limpo à saturação intensa do TubeTone, incluindo compressão interna. Experimente a mesma linha de baixo nas três versões com níveis de saída próximos.",
+      "url": "https://www.tone3000.com/tones/tc-electronic-bh500-92097",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-23",
+      "ordem": 79
     }
   ]
 }
