@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-23T23:01:40.860Z",
-  "alteradoEm": "2026-12-23",
-  "rodada": "Duas seleções A2: Fuchs ODS PA100 direto para guitarra e Acoustic 320 com caixa Ampeg 6×10 para baixo. Links do ENGL E570 e BH500 conferidos.",
+  "revisadoEm": "2026-12-24T11:05:08.945Z",
+  "alteradoEm": "2026-12-24",
+  "rodada": "Duas seleções A2: Kustom K150-1 sem caixa para guitarra e Quilter Bass Block V803 para baixo. Links do Fuchs ODS PA100 e BH500 conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1667,6 +1667,44 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-23",
       "ordem": 81
+    },
+    {
+      "id": "t3k-53113",
+      "titulo": "Kustom K150-1 · cabeçote vintage com variações de entrada",
+      "marca": "Kustom",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "markswarbrick",
+      "nota": "Sete perfis A2, incluindo configurações do circuito de brilho e ajustes com drive suplementar. Use o mesmo IR nas comparações; prefira inicialmente os perfis com ESR mais baixo, pois um deles apresenta erro de modelagem elevado.",
+      "url": "https://www.tone3000.com/tones/kustom-k150-1-amp-head-only-53113",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 82
+    },
+    {
+      "id": "t3k-29796",
+      "titulo": "Quilter Bass Block V803 · quatro vozes para baixo",
+      "marca": "Quilter",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Sem caixa",
+      "instrumento": "Baixo",
+      "criador": "gtirard",
+      "nota": "Quatro perfis A2 combinando os modos Warm e Qtube com as entradas Flat e Scoop, mantendo o ganho na metade. Compare a resposta dos médios com o mesmo nível de entrada.",
+      "url": "https://www.tone3000.com/tones/quilter-bass-block-v803-29796",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 83
     }
   ]
 }
