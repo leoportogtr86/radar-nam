@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-24T17:05:18.906Z",
+  "revisadoEm": "2026-12-24T23:03:19.441Z",
   "alteradoEm": "2026-12-24",
-  "rodada": "Duas seleções A2: JOYO Tweedy limpo com caixa para guitarra e Fuhrmann Bass+ para baixo. Links do Quilter V803 e Acoustic 320 conferidos.",
+  "rodada": "Dois pedais Source Audio ZIO em A2: pré/boost de guitarra e pré/DI de baixo. Links do JOYO Tweedy e Fuhrmann Bass+ conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1745,6 +1745,44 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-24",
       "ordem": 85
+    },
+    {
+      "id": "t3k-103204",
+      "titulo": "Source Audio ZIO · quatro circuitos de pré e boost",
+      "marca": "Source Audio",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "dronek",
+      "nota": "Oito modelos A2: dois níveis de saída para cada um dos modos JFET, Low-Cut, Studio e E-Plex. Compare os modos com a saída compensada para distinguir equalização de aumento de volume.",
+      "url": "https://www.tone3000.com/tones/source-audio-zio-analog-front-end-boost-103204",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 86
+    },
+    {
+      "id": "t3k-35046",
+      "titulo": "Source Audio Bass ZIO · pré e DI com dois ajustes",
+      "marca": "Source Audio",
+      "tipo": "Pré-amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "plingubus",
+      "nota": "Dois perfis A2 com Scoop ligado e Grit desligado, variando graves e agudos. Os modelos não incluem o IR usado na regulagem; compare com a mesma caixa virtual.",
+      "url": "https://www.tone3000.com/tones/source-audio-zio-analog-bass-preamp-di-35046",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 87
     }
   ]
 }
