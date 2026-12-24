@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-24T11:05:08.945Z",
+  "revisadoEm": "2026-12-24T17:05:18.906Z",
   "alteradoEm": "2026-12-24",
-  "rodada": "Duas seleções A2: Kustom K150-1 sem caixa para guitarra e Quilter Bass Block V803 para baixo. Links do Fuchs ODS PA100 e BH500 conferidos.",
+  "rodada": "Duas seleções A2: JOYO Tweedy limpo com caixa para guitarra e Fuhrmann Bass+ para baixo. Links do Quilter V803 e Acoustic 320 conferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1705,6 +1705,46 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-24",
       "ordem": 83
+    },
+    {
+      "id": "t3k-4952",
+      "titulo": "JOYO Bantamp XL Tweedy · limpo com caixa 1×12",
+      "marca": "JOYO",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "omikl",
+      "nota": "Um perfil A2 do canal limpo com falante Pulse P12S em gabinete Kustom. Experimente como base neutra para comparar seus pedais de drive, sem duplicar a caixa com outro IR.",
+      "url": "https://www.tone3000.com/tones/joyo-tweedy-clean-4952",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 84
+    },
+    {
+      "id": "t3k-54749",
+      "titulo": "Fuhrmann Bass+ · pré de baixo com variações de drive",
+      "marca": "Fuhrmann",
+      "tipo": "Pré-amplificador",
+      "ganhos": [],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "noahcezario",
+      "nota": "Quatro modelos A2 com diferentes ajustes do canal de saturação e um perfil identificado por +9 dB. Compare os níveis de saída antes de avaliar a resposta dinâmica de cada versão.",
+      "url": "https://www.tone3000.com/tones/fuhrmann-bass-preamp-54749",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-24",
+      "ordem": 85
     }
   ]
 }
