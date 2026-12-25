@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-24T23:03:19.441Z",
-  "alteradoEm": "2026-12-24",
-  "rodada": "Dois pedais Source Audio ZIO em A2: pré/boost de guitarra e pré/DI de baixo. Links do JOYO Tweedy e Fuhrmann Bass+ conferidos.",
+  "revisadoEm": "2026-12-25T10:58:50.566Z",
+  "alteradoEm": "2026-12-25",
+  "rodada": "Três seleções A2 adicionadas: Dumble ODS, Demeter VTBP-201 e Bergantino Forté D; dois modelos Source Audio ZIO reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1783,6 +1783,65 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-24",
       "ordem": 87
+    },
+    {
+      "id": "t3k-102106",
+      "titulo": "Dumble Overdrive Special · canal limpo, sem caixa",
+      "marca": "Dumble",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "henriquemarcosaugusto03",
+      "nota": "Modelo A2 de um ajuste limpo do ODS, com versões Full e Lite. Use o mesmo IR para comparar o comportamento com outros cabeçotes e teste sua própria execução suave e forte.",
+      "url": "https://www.tone3000.com/tones/dumble-overdrive-special-102106",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-25",
+      "ordem": 88
+    },
+    {
+      "id": "t3k-123311",
+      "titulo": "Demeter VTBP-201 · dez regulagens de pré valvulado",
+      "marca": "Demeter",
+      "tipo": "Pré-amplificador",
+      "ganhos": [],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "dawghouse",
+      "nota": "Dez modelos A2 numerados do pré valvulado de rack, gravado diretamente após reamp. Compare as regulagens com o nível de saída compensado; a cadeia informada não inclui caixa.",
+      "url": "https://www.tone3000.com/tones/demeter-vtbp-201-123311",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-25",
+      "ordem": 89
+    },
+    {
+      "id": "t3k-123022",
+      "titulo": "Bergantino Forté D · cabeçote de baixo com drive",
+      "marca": "Bergantino",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Sem caixa",
+      "instrumento": "Baixo",
+      "criador": "jrubio2504",
+      "nota": "Um modelo A2 do Forté D com drive acionado, conforme o autor. Experimente com uma caixa virtual de baixo e iguale o volume na comparação com perfis limpos.",
+      "url": "https://www.tone3000.com/tones/bergantino-123022",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-25",
+      "ordem": 90
     }
   ]
 }
