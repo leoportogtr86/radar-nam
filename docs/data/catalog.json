@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-25T10:58:50.566Z",
-  "alteradoEm": "2026-12-25",
-  "rodada": "Três seleções A2 adicionadas: Dumble ODS, Demeter VTBP-201 e Bergantino Forté D; dois modelos Source Audio ZIO reconferidos.",
+  "revisadoEm": "2026-12-27T23:00:19.000Z",
+  "alteradoEm": "2026-12-27",
+  "rodada": "Três seleções A2: Genzler Kinetix 800 DI, Koch Powertone II e pedal Revv G3; Demeter e Fuhrmann reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1842,6 +1842,67 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-25",
       "ordem": 90
+    },
+    {
+      "id": "t3k-121607",
+      "titulo": "Genzler Kinetix 800 · 18 ajustes de baixo pela DI",
+      "marca": "Genzler",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "mortonfizzback",
+      "nota": "Seleção A2 com variações de ganho, boost, voicing e equalização. Experimente começar por um perfil de EQ plano e compare as opções com o volume compensado.",
+      "url": "https://www.tone3000.com/tones/genzler-kinetix-800-121607",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-27",
+      "ordem": 91
+    },
+    {
+      "id": "t3k-2753",
+      "titulo": "Koch Powertone II EL34 · dois ajustes de alto ganho",
+      "marca": "Koch",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "dertag",
+      "nota": "Duas capturas A2 do terceiro canal do cabeçote, sem caixa gravada. Compare as duas com o mesmo IR para distinguir a resposta dos ajustes.",
+      "url": "https://www.tone3000.com/tones/koch-powertone-ii-el34-di-higain-2753",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-27",
+      "ordem": 92
+    },
+    {
+      "id": "t3k-57442",
+      "titulo": "Revv G3 · pedal de drive",
+      "marca": "Revv",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "fuzzey",
+      "nota": "Uma captura A2 com Full e Lite listados. Opção para comparar um bloco de drive NAM antes de um amplificador interno; regulagem de ganho não informada.",
+      "url": "https://www.tone3000.com/tones/revv-g3-57442",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-27",
+      "ordem": 93
     }
   ]
 }
