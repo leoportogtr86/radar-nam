@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-28T17:03:52.000Z",
-  "alteradoEm": "2026-12-28",
-  "rodada": "Três seleções A2: VHT Pittbull Ultra Lead, JHS Morning Glory e Broughton Messenger V2; Synergy e Wampler reconferidos.",
+  "revisadoEm": "2026-12-28T23:03:02.000Z",
+  "alteradoEm": "2026-12-28T23:03:02.000Z",
+  "rodada": "Três seleções A2: KSR Ceres One + PA-50R, Xotic RC Booster V1 e Fodera × Trickfish; JHS e Broughton reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2033,6 +2033,70 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-28",
       "ordem": 99
+    },
+    {
+      "id": "t3k-67220",
+      "titulo": "KSR Ceres One + PA-50R · dois ajustes",
+      "marca": "KSR",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "martinfritz93",
+      "nota": "Dois modelos A2 unem o pré Ceres One e o estágio de potência valvulado, sem boost adicional. Um privilegia os médios; escolha uma IR separada para ambos.",
+      "url": "https://www.tone3000.com/tones/ksr-ceres-one-ksr-pa-50r-67220",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 100
+    },
+    {
+      "id": "t3k-125663",
+      "titulo": "Xotic RC Booster V1 · três ajustes calibrados",
+      "marca": "Xotic",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo",
+        "Baixo"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "melotonelabs",
+      "nota": "Três modelos A2 do pedal direto, com ganho e volume diferentes. Permitem comparar como o boost interage com um amp sem trocar a equalização do pedal.",
+      "url": "https://www.tone3000.com/tones/xotic-effects-rc-booster-v1-red-led-stamped-serial-125663",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 101
+    },
+    {
+      "id": "t3k-129078",
+      "titulo": "Fodera × Trickfish Preamp & Practice Amp",
+      "marca": "Fodera × Trickfish",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "dawghouse",
+      "nota": "Dez ajustes A2 do pré de baixo, sem caixa na cadeia de captura. Alternativa direta para comparar a equalização com outros prés do catálogo.",
+      "url": "https://www.tone3000.com/tones/fodera-x-trickfish-preamp-practice-amp-129078",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 102
     }
   ]
 }
