@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-27T23:00:19.000Z",
-  "alteradoEm": "2026-12-27",
-  "rodada": "Três seleções A2: Genzler Kinetix 800 DI, Koch Powertone II e pedal Revv G3; Demeter e Fuhrmann reconferidos.",
+  "revisadoEm": "2026-12-28T11:00:13.000Z",
+  "alteradoEm": "2026-12-28",
+  "rodada": "Três seleções A2: Synergy JMP, Wampler Tumnus Deluxe e cadeia de baixo Radial/Empress/Boss; Revv e Genzler reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1903,6 +1903,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-27",
       "ordem": 93
+    },
+    {
+      "id": "t3k-81303",
+      "titulo": "Synergy Marshall JMP · canais Red e Green",
+      "marca": "Synergy",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "reptilelikeme",
+      "nota": "Quatro modelos A2: dois diretos e dois com simulação de caixa. Escolha as versões Direct para usar o seu IR preferido, ou compare as outras sem duplicar a simulação.",
+      "url": "https://www.tone3000.com/tones/synergy-marshall-jmp-81303",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 94
+    },
+    {
+      "id": "t3k-115721",
+      "titulo": "Wampler Tumnus Deluxe · quatro níveis de drive",
+      "marca": "Wampler",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "wamplertastejoyobudget",
+      "nota": "Quatro modelos A2, incluindo três níveis de ganho no modo Normal e uma alternativa Hot. Compare com o mesmo amplificador e volume de saída.",
+      "url": "https://www.tone3000.com/tones/wampler-tumnus-deluxe-115721",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 95
+    },
+    {
+      "id": "t3k-74470",
+      "titulo": "Radial Bassbone OD + Empress + Boss PQ-3B",
+      "marca": "Radial",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "eyanmccullars",
+      "nota": "Uma captura A2 de três pedais em sequência, com compressor e EQ incluídos. Não é um Bassbone isolado; os ajustes individuais estão incorporados ao perfil.",
+      "url": "https://www.tone3000.com/tones/radial-bassbone-od-empress-bass-comp-boss-pq-3b-74470",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 96
     }
   ]
 }
