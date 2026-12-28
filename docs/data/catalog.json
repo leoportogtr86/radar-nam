@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-28T11:00:13.000Z",
+  "revisadoEm": "2026-12-28T17:03:52.000Z",
   "alteradoEm": "2026-12-28",
-  "rodada": "Três seleções A2: Synergy JMP, Wampler Tumnus Deluxe e cadeia de baixo Radial/Empress/Boss; Revv e Genzler reconferidos.",
+  "rodada": "Três seleções A2: VHT Pittbull Ultra Lead, JHS Morning Glory e Broughton Messenger V2; Synergy e Wampler reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -1968,6 +1968,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-28",
       "ordem": 96
+    },
+    {
+      "id": "t3k-130134",
+      "titulo": "VHT Pittbull Ultra Lead · Bogner Uber 4×12",
+      "marca": "VHT",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "ultimatemetalguitartones",
+      "nota": "Perfil A2 de alto ganho que inclui a caixa Bogner e dois microfones. Use sem acrescentar outra simulação de caixa ao comparar com cabeçotes diretos.",
+      "url": "https://www.tone3000.com/tones/vht-ulta-lead-bogner-uber-412-130134",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 97
+    },
+    {
+      "id": "t3k-89713",
+      "titulo": "JHS Morning Glory V4 · boost até drive forte",
+      "marca": "JHS",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "autoguitarrig",
+      "nota": "Quatro capturas A2 do pedal isolado, com duas posições da chave de ganho. Compare os ajustes com o mesmo amp interno e nível de saída compensado.",
+      "url": "https://www.tone3000.com/tones/jhs-morning-glory-v4-89713",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 98
+    },
+    {
+      "id": "t3k-125054",
+      "titulo": "Broughton Audio Messenger V2 · dez ajustes de pré e DI",
+      "marca": "Broughton Audio",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "dawghouse",
+      "nota": "Dez modelos A2 numerados do pré de baixo, gravados diretamente. Compare as variações de EQ antes de escolher uma caixa ou deixar o som direto.",
+      "url": "https://www.tone3000.com/tones/broughton-audio-messenger-v2-125054",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-28",
+      "ordem": 99
     }
   ]
 }
