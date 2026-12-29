@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-29T11:03:43.000Z",
-  "alteradoEm": "2026-12-29T11:03:43.000Z",
-  "rodada": "Três seleções A2: RedSeven Leviathan, Kingsley Page V3 e Jad Freer SISMA; KSR e Fodera × Trickfish reconferidos.",
+  "revisadoEm": "2026-12-29T17:04:25.000Z",
+  "alteradoEm": "2026-12-29T17:04:25.000Z",
+  "rodada": "Três seleções A2: Fortin Cali 50, ZVEX Mastotron e Pike Vulcan XL; Kingsley e Jad Freer reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2162,6 +2162,73 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-29",
       "ordem": 105
+    },
+    {
+      "id": "t3k-91627",
+      "titulo": "Fortin Cali 50 · perfil direto de alto ganho",
+      "marca": "Fortin",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "ultimatemetalguitartones",
+      "nota": "Um modelo A2 do cabeçote em ajuste de metal. Experimente com a mesma IR utilizada em outros perfis diretos para comparar apenas o amplificador.",
+      "url": "https://www.tone3000.com/tones/fortin-cali-50-tight-metal--91627",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 106
+    },
+    {
+      "id": "t3k-121640",
+      "titulo": "ZVEX Mastotron · 39 variações de fuzz",
+      "marca": "ZVEX",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "wamplertastejoyobudget",
+      "nota": "Conjunto A2 com diferentes níveis de fuzz, graves e ajustes de corte do sinal. O criador destaca nove opções para começar a comparação sem percorrer o pacote inteiro.",
+      "url": "https://www.tone3000.com/tones/zvex-mastotron-121640",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 107
+    },
+    {
+      "id": "t3k-73025",
+      "titulo": "Pike Vulcan XL · modo Modern",
+      "marca": "Pike Amplification",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "aneehall",
+      "nota": "Sete variantes A2 de overdrive para baixo, no modo Modern, com EQ neutra e mistura totalmente processada. Compare o ganho mantendo o restante da cadeia constante.",
+      "url": "https://www.tone3000.com/tones/pike-amplification-vulcan-xl-modern-73025",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 108
     }
   ]
 }
