@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-28T23:03:02.000Z",
-  "alteradoEm": "2026-12-28T23:03:02.000Z",
-  "rodada": "Três seleções A2: KSR Ceres One + PA-50R, Xotic RC Booster V1 e Fodera × Trickfish; JHS e Broughton reconferidos.",
+  "revisadoEm": "2026-12-29T11:03:43.000Z",
+  "alteradoEm": "2026-12-29T11:03:43.000Z",
+  "rodada": "Três seleções A2: RedSeven Leviathan, Kingsley Page V3 e Jad Freer SISMA; KSR e Fodera × Trickfish reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2097,6 +2097,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-28",
       "ordem": 102
+    },
+    {
+      "id": "t3k-125035",
+      "titulo": "RedSeven Leviathan · canal vermelho direto",
+      "marca": "RedSeven",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "ultimatemetalguitartones",
+      "nota": "Modelo A2 do canal vermelho com válvulas KT88 e brilho ativado. Use uma IR separada para comparar diferentes caixas sem trocar a captura do cabeçote.",
+      "url": "https://www.tone3000.com/tones/redseven-leviathan-tight-metal-125035",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 103
+    },
+    {
+      "id": "t3k-125863",
+      "titulo": "Kingsley Page V3 · três modos de boost valvulado",
+      "marca": "Kingsley",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "melotonelabs",
+      "nota": "Três modelos A2 com os controles na posição central e modos distintos. O efeito elétrico do pedal sobre captadores passivos não está representado, segundo o criador.",
+      "url": "https://www.tone3000.com/tones/kingsley-page-v3-tube-boost-overdrive-125863",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 104
+    },
+    {
+      "id": "t3k-94785",
+      "titulo": "Jad Freer SISMA · dez níveis de ganho",
+      "marca": "Jad Freer Audio",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "comboglc",
+      "nota": "Dez modelos A2 obtidos pela saída de linha, com equalização fixa e diferentes posições de ganho. Útil para comparar a transição do limpo à saturação, sem caixa incorporada.",
+      "url": "https://www.tone3000.com/tones/jad-freer-audio-sisma-bass-head-gain-stages-94785",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 105
     }
   ]
 }
