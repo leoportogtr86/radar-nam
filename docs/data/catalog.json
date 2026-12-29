@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-29T17:04:25.000Z",
-  "alteradoEm": "2026-12-29T17:04:25.000Z",
-  "rodada": "Três seleções A2: Fortin Cali 50, ZVEX Mastotron e Pike Vulcan XL; Kingsley e Jad Freer reconferidos.",
+  "revisadoEm": "2026-12-29T23:05:20.000Z",
+  "alteradoEm": "2026-12-29T23:05:20.000Z",
+  "rodada": "Três seleções A2: Suhr Badger 30, Barber Gain Changer e EHX Bass Big Muff; Fortin e Pike reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2229,6 +2229,73 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-29",
       "ordem": 108
+    },
+    {
+      "id": "t3k-122657",
+      "titulo": "Suhr Badger 30 V2 · timbre limpo",
+      "marca": "Suhr",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "faudio",
+      "nota": "Um modelo A2 em ajuste limpo, publicado como captura de amplificador com caixa. Boa referência para comparar com outros timbres limpos, sem acrescentar uma segunda simulação de caixa.",
+      "url": "https://www.tone3000.com/tones/suhr-bdgr-30-clean-122657",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 109
+    },
+    {
+      "id": "t3k-91004",
+      "titulo": "Barber Gain Changer · dois modos, quatro ajustes",
+      "marca": "Barber",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "paulbradshawguitar",
+      "nota": "Quatro modelos A2 combinam dois níveis de ganho com os dois modos do pedal. Volume e tonalidade foram mantidos iguais na captura, facilitando a comparação.",
+      "url": "https://www.tone3000.com/tones/barber-gain-changer-91004",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 110
+    },
+    {
+      "id": "t3k-34237",
+      "titulo": "Electro-Harmonix Bass Big Muff · Normal e Dry",
+      "marca": "Electro-Harmonix",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "carlosalvgonz",
+      "nota": "Seis modelos A2: três níveis de sustain em cada um dos dois modos. No Dry, parte do sinal limpo já foi incorporada à captura; no Normal, todo o sinal passa pelo fuzz.",
+      "url": "https://www.tone3000.com/tones/ehx-bass-big-muff-34237",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-29",
+      "ordem": 111
     }
   ]
 }
