@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-29T23:05:20.000Z",
-  "alteradoEm": "2026-12-29T23:05:20.000Z",
-  "rodada": "Três seleções A2: Suhr Badger 30, Barber Gain Changer e EHX Bass Big Muff; Fortin e Pike reconferidos.",
+  "revisadoEm": "2026-12-30T10:59:42.471Z",
+  "alteradoEm": "2026-12-30T10:59:42.471Z",
+  "rodada": "Três novas seleções A2: Splawn Quick Rod, Maxon OD808 e Two Notes Le Bass. Links Suhr Badger e Barber Gain Changer reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2296,6 +2296,75 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-29",
       "ordem": 111
+    },
+    {
+      "id": "t3k-85627",
+      "titulo": "Splawn Quick Rod 2018 · clean, OD1 e OD2",
+      "marca": "Splawn",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "paulbradshawguitar",
+      "nota": "Oito modelos A2, incluindo um limpo, seis combinações dos modos OD1 e OD2 e uma versão OD2 com boost Maxon. Como o cabeçote foi capturado com loadbox, use o mesmo IR para comparar as opções.",
+      "url": "https://www.tone3000.com/tones/splawn-quick-rod-2018-100w-85627",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 112
+    },
+    {
+      "id": "t3k-1086",
+      "titulo": "Maxon OD808 · cinco níveis de drive",
+      "marca": "Maxon",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "gpso",
+      "nota": "Cinco modelos convertidos para A2 com o controle de drive variando de zero ao máximo. Compare com um amplificador e uma caixa constantes para perceber o efeito de cada regulagem.",
+      "url": "https://www.tone3000.com/tones/maxon-od808-pack-1086",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 113
+    },
+    {
+      "id": "t3k-121698",
+      "titulo": "Two Notes Le Bass · três timbres de pré",
+      "marca": "Two Notes",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "brainstormbass",
+      "nota": "Três modelos A2 do pré valvulado de baixo, com opções limpa, overdrive e distorção. A sequência ajuda a comparar a saturação sem trocar de família de equipamento.",
+      "url": "https://www.tone3000.com/tones/two-notes-le-bass-tube-preamp-2016-121698",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 114
     }
   ]
 }
