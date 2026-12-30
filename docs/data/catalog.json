@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-30T10:59:42.471Z",
-  "alteradoEm": "2026-12-30T10:59:42.471Z",
-  "rodada": "Três novas seleções A2: Splawn Quick Rod, Maxon OD808 e Two Notes Le Bass. Links Suhr Badger e Barber Gain Changer reconferidos.",
+  "revisadoEm": "2026-12-30T17:04:32.388Z",
+  "alteradoEm": "2026-12-30T17:04:32.388Z",
+  "rodada": "Três novas seleções A2: Egnater Renegade, Walrus Audio Ages e Ampeg SGT-DI. Links Maxon OD808 e Two Notes Le Bass reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2365,6 +2365,74 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-30",
       "ordem": 114
+    },
+    {
+      "id": "t3k-116548",
+      "titulo": "Egnater Renegade · 6L6, EL34 e mistura",
+      "marca": "Egnater",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "mick8187",
+      "nota": "Dezesseis modelos A2 do cabeçote com opções limpas e saturadas, diferentes ajustes de EQ e seleção de válvulas. Compare 6L6, EL34 e Blend com o mesmo ajuste e IR.",
+      "url": "https://www.tone3000.com/tones/egnater-renegade-116548",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 115
+    },
+    {
+      "id": "t3k-94428",
+      "titulo": "Walrus Audio Ages · cinco modos, dois ganhos",
+      "marca": "Walrus Audio",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "abreu",
+      "nota": "Dez modelos A2 cruzam os cinco modos com duas posições de ganho, mantendo a equalização centralizada. Útil para comparar as características dos modos antes de escolher o drive.",
+      "url": "https://www.tone3000.com/tones/walrus-audio-ages-five-stage-overdrive-lowmid-gain-94428",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 116
+    },
+    {
+      "id": "t3k-125418",
+      "titulo": "Ampeg SGT-DI 2025 · SVT e B15 sem IR",
+      "marca": "Ampeg",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "darwinscat",
+      "nota": "Vinte e dois perfis A2, onze posições de saturação em cada uma das duas vozes. O IR interno foi desativado e a equalização mantida constante, permitindo escolher uma caixa virtual separadamente.",
+      "url": "https://www.tone3000.com/tones/ampeg-sgt-di-2025-125418",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 117
     }
   ]
 }
