@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-30T17:04:32.388Z",
-  "alteradoEm": "2026-12-30T17:04:32.388Z",
-  "rodada": "Três novas seleções A2: Egnater Renegade, Walrus Audio Ages e Ampeg SGT-DI. Links Maxon OD808 e Two Notes Le Bass reconferidos.",
+  "revisadoEm": "2026-12-30T22:58:58.647Z",
+  "alteradoEm": "2026-12-30T22:58:58.647Z",
+  "rodada": "Três novas seleções A2: Polytone Mini Brute IV, Mad Professor Stone Grey Distortion e Mesa Subway D-800+. Links Egnater Renegade e Ampeg SGT-DI reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2433,6 +2433,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-30",
       "ordem": 117
+    },
+    {
+      "id": "t3k-103047",
+      "titulo": "Polytone Mini Brute IV · combo limpo de jazz",
+      "marca": "Polytone",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "mick8187",
+      "nota": "Um perfil A2 do combo com falante de 15 polegadas e microfone SM57, voltado para timbres limpos. A caixa já está incorporada, então compare sem outro IR.",
+      "url": "https://www.tone3000.com/tones/polytone-mini-brute-iv-amp-cab-103047",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 118
+    },
+    {
+      "id": "t3k-121968",
+      "titulo": "Mad Professor Stone Grey Distortion · boost a distorção",
+      "marca": "Mad Professor",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "pohjonenatte",
+      "nota": "Variações A2 de volume, tonalidade e drive, incluindo ajustes com drive zerado. Dez modelos já exibiam métricas A2 na revisão; um ainda estava em processamento.",
+      "url": "https://www.tone3000.com/tones/mad-professor-stone-grey-distortion-121968",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 119
+    },
+    {
+      "id": "t3k-126154",
+      "titulo": "Mesa/Boogie Subway D-800+ · oito ajustes do pré",
+      "marca": "Mesa/Boogie",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "marcelschoen",
+      "nota": "Oito variantes A2 com diferentes curvas de EQ do pré, incluindo duas identificadas como Flat. O autor informa captura pelo effects send e por meio do Anagram, sem estágio de potência ou caixa.",
+      "url": "https://www.tone3000.com/tones/mesa-subway-d-800-bass-amp-126154",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-30",
+      "ordem": 120
     }
   ]
 }
