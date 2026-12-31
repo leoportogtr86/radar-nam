@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-30T22:58:58.647Z",
-  "alteradoEm": "2026-12-30T22:58:58.647Z",
-  "rodada": "Três novas seleções A2: Polytone Mini Brute IV, Mad Professor Stone Grey Distortion e Mesa Subway D-800+. Links Egnater Renegade e Ampeg SGT-DI reconferidos.",
+  "revisadoEm": "2026-12-31T10:58:56.199Z",
+  "alteradoEm": "2026-12-31",
+  "rodada": "Três novas seleções A2: Bugera Infinium V22, DOD Preamp 250 e Laney Digbeth. Links Polytone e Mad Professor reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2498,6 +2498,74 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-30",
       "ordem": 120
+    },
+    {
+      "id": "t3k-117885",
+      "titulo": "Bugera Infinium V22 · entradas normal e bright",
+      "marca": "Bugera",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "mick8187",
+      "nota": "Quatorze modelos A2 com canais limpo e saturado, entradas normal e brilhante, curvas de EQ e reforço de médios. Compare pares com o mesmo IR para perceber a diferença dos ajustes.",
+      "url": "https://www.tone3000.com/tones/bugera-infinium-v22-117885",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 121
+    },
+    {
+      "id": "t3k-96846",
+      "titulo": "DOD Overdrive Preamp 250 · ganho moderado",
+      "marca": "DOD",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "shoegeezer",
+      "nota": "Um modelo A2 do clássico 250 em ajuste de drive moderado e leve aumento de nível. Ponto de partida para comparar o pedal antes de um amp limpo ou no início da saturação.",
+      "url": "https://www.tone3000.com/tones/dod-preamp250-96846",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 122
+    },
+    {
+      "id": "t3k-105837",
+      "titulo": "Laney Digbeth · FET e onze etapas de ganho",
+      "marca": "Laney",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Baixo",
+      "criador": "leenykeany",
+      "nota": "Doze modelos A2 calibrados, identificados de G0 a G10 e FET, com EQ neutra segundo o autor. Permitem comparar a progressão da saturação sem trocar a equalização entre perfis.",
+      "url": "https://www.tone3000.com/tones/laney-digbeth-105837",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 123
     }
   ]
 }
