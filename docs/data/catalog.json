@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-31T17:05:43.415Z",
+  "revisadoEm": "2026-12-31T22:55:59.851Z",
   "alteradoEm": "2026-12-31",
-  "rodada": "Três novas seleções A2: Randall RG-100HT, Danelectro Pastrami e Fender Rumble 100. Links Bugera V22 e DOD 250 reconferidos.",
+  "rodada": "Três novas seleções A2: ADA MP-2, Fulltone Fulldrive 2 e Sovtek Bassov Blues Boy. Links Randall RG-100HT e Danelectro Pastrami reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2631,6 +2631,72 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-31",
       "ordem": 126
+    },
+    {
+      "id": "t3k-6946",
+      "titulo": "ADA MP-2 · pré de rack Warm High Gain",
+      "marca": "ADA",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Guitarra",
+      "criador": "treblecrossstudios",
+      "nota": "Um perfil A2 do modo 7 de alto ganho do pré de guitarra, obtido pela saída sem emulação de falante. Sirva-se de caixa virtual e efeitos separados para montar a cadeia.",
+      "url": "https://www.tone3000.com/tones/ada-mp-2-6946",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 127
+    },
+    {
+      "id": "t3k-35851",
+      "titulo": "Fulltone Fulldrive 2 · três modos e boost",
+      "marca": "Fulltone",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "MaestrodiMusica",
+      "nota": "A página lista 147 modelos A2 da versão de 2005 sem MOSFET, com modos Vintage, Flat Mids e Comp Cut, além de combinações de boost. Comece comparando ajustes iguais de drive e tone entre os modos.",
+      "url": "https://www.tone3000.com/tones/fulltone-fulldrive-2-35851",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 128
+    },
+    {
+      "id": "t3k-30054",
+      "titulo": "Sovtek Bassov Blues Boy MIG 100 · KT88",
+      "marca": "Sovtek",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "grindmasterflesh",
+      "nota": "Três perfis A2 do cabeçote sem caixa, descritos pelo autor como limpos a levemente saturados. Experimente-os com o mesmo IR de baixo para comparar o grau de saturação.",
+      "url": "https://www.tone3000.com/tones/sovtek-bassov-blues-boy-mig-100-kt88-30054",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 129
     }
   ]
 }
