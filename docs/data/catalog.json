@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-31T10:58:56.199Z",
+  "revisadoEm": "2026-12-31T17:05:43.415Z",
   "alteradoEm": "2026-12-31",
-  "rodada": "Três novas seleções A2: Bugera Infinium V22, DOD Preamp 250 e Laney Digbeth. Links Polytone e Mad Professor reconferidos.",
+  "rodada": "Três novas seleções A2: Randall RG-100HT, Danelectro Pastrami e Fender Rumble 100. Links Bugera V22 e DOD 250 reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2566,6 +2566,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-31",
       "ordem": 123
+    },
+    {
+      "id": "t3k-6779",
+      "titulo": "Randall RG-100HT · saturação de rack",
+      "marca": "Randall",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "treblecrossstudios",
+      "nota": "Um perfil A2 da versão de rack do amplificador de estado sólido, com ganho no máximo. Use uma caixa virtual separada para comparar o timbre saturado com outros cabeçotes.",
+      "url": "https://www.tone3000.com/tones/randall-rg-100ht-6779",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 124
+    },
+    {
+      "id": "t3k-81888",
+      "titulo": "Danelectro Pastrami · quatro posições de drive",
+      "marca": "Danelectro",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "mikeybaby",
+      "nota": "Quatro modelos A2 do pequeno overdrive, variando o drive de 9 horas até o máximo. Compare o início da saturação e o ajuste mais intenso com um amp limpo.",
+      "url": "https://www.tone3000.com/tones/danelectro-pastrami-overdrive-81888",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 125
+    },
+    {
+      "id": "t3k-28269",
+      "titulo": "Fender Rumble 100 · DI limpa normal e bright",
+      "marca": "Fender",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "solomon5009",
+      "nota": "Dois perfis A2 obtidos pela saída DI, com graves, médios e agudos no centro. A diferença é o modo Bright; serve para comparar a resposta com a mesma linha de baixo.",
+      "url": "https://www.tone3000.com/tones/fender-rumble-100-28269",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2026-12-31",
+      "ordem": 126
     }
   ]
 }
