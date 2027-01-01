@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2026-12-31T22:55:59.851Z",
-  "alteradoEm": "2026-12-31",
-  "rodada": "Três novas seleções A2: ADA MP-2, Fulltone Fulldrive 2 e Sovtek Bassov Blues Boy. Links Randall RG-100HT e Danelectro Pastrami reconferidos.",
+  "revisadoEm": "2027-01-01T11:04:50.323Z",
+  "alteradoEm": "2027-01-01",
+  "rodada": "Três novas seleções A2: Lee Jackson GP-1000, Warm Audio ODD e DSM & Humboldt Simplifier Bass Station. ADA MP-2 e Sovtek Bassov revisados.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2697,6 +2697,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2026-12-31",
       "ordem": 129
+    },
+    {
+      "id": "t3k-6780",
+      "titulo": "Lee Jackson GP-1000 · pré valvulado de 1987",
+      "marca": "Lee Jackson",
+      "tipo": "Pré-amplificador",
+      "ganhos": [
+        "Alto"
+      ],
+      "cadeia": "Pré isolado",
+      "instrumento": "Guitarra",
+      "criador": "treblecrossstudios",
+      "nota": "Um A2 do pré de rack com válvulas originais e distorção no máximo, gravado com Master 2. Combine com um estágio de potência e caixa de sua escolha para explorar esse timbre.",
+      "url": "https://www.tone3000.com/tones/lee-jackson-gp-1000-perfect-connection-preamp-87-version-6780",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 130
+    },
+    {
+      "id": "t3k-115760",
+      "titulo": "Warm Audio ODD v1 · três níveis de drive",
+      "marca": "Warm Audio",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "wamplertastejoyobudget",
+      "nota": "Três variantes A2 com a chave High Pass e o controle de tone próximo do máximo. Útil para comparar intensidade de saturação sem trocar o restante da cadeia.",
+      "url": "https://www.tone3000.com/tones/warm-audio-odd-115760",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 131
+    },
+    {
+      "id": "t3k-84610",
+      "titulo": "DSM & Humboldt Simplifier Bass Station · 8×10",
+      "marca": "DSM & Humboldt",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "charliewilhelm",
+      "nota": "Um perfil A2 do pedal de baixo com saturação incipiente e simulação de caixa 8×10, segundo o autor. Comece sem IR adicional para evitar dupla simulação.",
+      "url": "https://www.tone3000.com/tones/dsm-humboldt-simplifier-bass-station-84610",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 132
     }
   ]
 }
