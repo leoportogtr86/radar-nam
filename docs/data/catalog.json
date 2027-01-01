@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2027-01-01T17:01:13.168Z",
+  "revisadoEm": "2027-01-01T23:03:17.312Z",
   "alteradoEm": "2027-01-01",
-  "rodada": "Três novas seleções A2: Valeton Asphalt TAR-20G, MI Audio Tube Zone e TecAmp Blackjag 900. Lee Jackson GP-1000 e Simplifier Bass Station revisados.",
+  "rodada": "Três novas seleções A2: Fryette GP/DI, Cornerstone Gladio SC e Trace Elliot Commando 150; Valeton e TecAmp reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2827,6 +2827,73 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2027-01-01",
       "ordem": 135
+    },
+    {
+      "id": "t3k-114474",
+      "titulo": "Fryette GP/DI · três níveis de ganho",
+      "marca": "Fryette",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Guitarra",
+      "criador": "davidschiedler",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Três perfis A2 com a carga interna na posição Deep: limpo, crunch e saturação alta. Use a mesma simulação de caixa para comparar os três sem mudar o restante da cadeia.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/fryette-gpdi-114474",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 136
+    },
+    {
+      "id": "t3k-105032",
+      "titulo": "Cornerstone Gladio SC · clean blend",
+      "marca": "Cornerstone",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "jroobz",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Sete perfis A2 em ajustes que vão de limpo a overdrive, com variações da mistura de sinal limpo. Experimente antes de um amplificador pouco saturado, com o volume ajustado para comparação.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/cornerstone-gladio-sc-105032",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 137
+    },
+    {
+      "id": "t3k-76116",
+      "titulo": "Trace Elliot Commando 150 · posições de microfone",
+      "marca": "Trace Elliot",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Baixo",
+      "criador": "savmza",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Quatro modelos A2 do combo de 1997, com EQ plana e microfone AKG D112 em diferentes distâncias e ângulos. Compare o ataque e o corpo sem acrescentar outro IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/trace-elliot-commando-150-1997-76116",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 138
     }
   ]
 }
