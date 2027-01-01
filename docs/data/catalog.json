@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2027-01-01T11:04:50.323Z",
+  "revisadoEm": "2027-01-01T17:01:13.168Z",
   "alteradoEm": "2027-01-01",
-  "rodada": "Três novas seleções A2: Lee Jackson GP-1000, Warm Audio ODD e DSM & Humboldt Simplifier Bass Station. ADA MP-2 e Sovtek Bassov revisados.",
+  "rodada": "Três novas seleções A2: Valeton Asphalt TAR-20G, MI Audio Tube Zone e TecAmp Blackjag 900. Lee Jackson GP-1000 e Simplifier Bass Station revisados.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2762,6 +2762,71 @@
       "fonte": "TONE3000",
       "adicionadoEm": "2027-01-01",
       "ordem": 132
+    },
+    {
+      "id": "t3k-108933",
+      "titulo": "Valeton Asphalt TAR-20G · três microfones",
+      "marca": "Valeton",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "danieljdtaylor04",
+      "nota": "Nove perfis A2 do pequeno cabeçote transistorizado, com a caixa Laney 2×12 e três microfones, em regulagens clean, breakup e drive. Compare os microfones mantendo o ganho fixo; a caixa já integra a captura.",
+      "url": "https://www.tone3000.com/tones/valeton-asphalt-tar-20g-the-sound-you-didnt-know-you-needed-108933",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 133
+    },
+    {
+      "id": "t3k-102465",
+      "titulo": "MI Audio Tube Zone · ganho e Character",
+      "marca": "MI Audio",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "dronek",
+      "nota": "Nove modelos A2 cruzando três níveis de drive com três posições de Character, que altera os graves antes da saturação. Compare uma linha nos três Character com o ganho em G4.",
+      "url": "https://www.tone3000.com/tones/mi-audio-tube-zone-overdrive-102465",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 134
+    },
+    {
+      "id": "t3k-45191",
+      "titulo": "TecAmp Blackjag 900 · DI e controles Taste/Rock",
+      "marca": "TecAmp",
+      "tipo": "Amplificador",
+      "ganhos": [],
+      "cadeia": "Direta / sem caixa",
+      "instrumento": "Baixo",
+      "criador": "jjo",
+      "nota": "Dezesseis modelos A2 pelo DI do cabeçote de baixo, com EQ neutra e diferentes valores de Taste e Rock. Compare as posições de Taste com Rock constante antes de incluir uma simulação de caixa.",
+      "url": "https://www.tone3000.com/tones/tecamp-blackjag-900-45191",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "fonte": "TONE3000",
+      "adicionadoEm": "2027-01-01",
+      "ordem": 135
     }
   ]
 }
