@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2027-01-01T23:03:17.312Z",
-  "alteradoEm": "2027-01-01",
-  "rodada": "Três novas seleções A2: Fryette GP/DI, Cornerstone Gladio SC e Trace Elliot Commando 150; Valeton e TecAmp reconferidos.",
+  "revisadoEm": "2027-01-02T11:05:25.326Z",
+  "alteradoEm": "2027-01-02",
+  "rodada": "Três novas seleções A2: EVH 5150 Iconic, Keeley Super Phat Mod e Fuzzrocious DemonStache; Fryette e Cornerstone reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2894,6 +2894,73 @@
       "url": "https://www.tone3000.com/tones/trace-elliot-commando-150-1997-76116",
       "adicionadoEm": "2027-01-01",
       "ordem": 138
+    },
+    {
+      "id": "t3k-76765",
+      "titulo": "EVH 5150 Iconic 15W · saída com emulação de caixa",
+      "marca": "EVH",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "jack98",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Sete modelos A2 com ajustes de clean, overdrive e distorção. A saída DI já inclui emulação de alto-falante segundo o criador; comece sem acrescentar um IR.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/evh-5150-iconic-76765",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 139
+    },
+    {
+      "id": "t3k-51741",
+      "titulo": "Keeley Super Phat Mod · modo Flat",
+      "marca": "Keeley",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "greatmre",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Seis modelos A2 com a chave em Flat, incluindo boost limpo, drive leve e ajuste próximo de fuzz. Compare o boost com o overdrive antes de um mesmo amp limpo.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/keeley-super-phat-mod-overdrive-51741",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 140
+    },
+    {
+      "id": "t3k-120985",
+      "titulo": "Fuzzrocious DemonStache · drive empilhado",
+      "marca": "Fuzzrocious",
+      "tipo": "Pedal",
+      "ganhos": [],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "markp277",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Dois perfis A2 do pedal customizado que reúne Demon e Greystache. Compare o Demon sozinho com ambos empilhados; a mistura com sinal limpo já faz parte dos ajustes capturados.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/fuzzrocious-demonstache-120985",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 141
     }
   ]
 }
