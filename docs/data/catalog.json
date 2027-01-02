@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revisadoEm": "2027-01-02T11:05:25.326Z",
+  "revisadoEm": "2027-01-02T17:05:21.983Z",
   "alteradoEm": "2027-01-02",
-  "rodada": "Três novas seleções A2: EVH 5150 Iconic, Keeley Super Phat Mod e Fuzzrocious DemonStache; Fryette e Cornerstone reconferidos.",
+  "rodada": "Três novas seleções A2: Budda Superdrive 18, Analog Man King of Tone e MXR M80 Bass DI+; EVH e Fuzzrocious reconferidos.",
   "items": [
     {
       "id": "t3k-101301",
@@ -2961,6 +2961,74 @@
       "url": "https://www.tone3000.com/tones/fuzzrocious-demonstache-120985",
       "adicionadoEm": "2027-01-02",
       "ordem": 141
+    },
+    {
+      "id": "t3k-119492",
+      "titulo": "Budda Superdrive 18 Series II · Bright e MidShift",
+      "marca": "Budda",
+      "tipo": "Amplificador",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio",
+        "Alto"
+      ],
+      "cadeia": "Amp + caixa",
+      "instrumento": "Guitarra",
+      "criador": "danieljdtaylor04",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Trinta modelos A2 com alto-falante original, três microfones e opções Bright no canal limpo e MidShift no drive. Compare o mesmo microfone com e sem a mudança de voicing.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/budda-superdrive-18-series-ii-119492",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 142
+    },
+    {
+      "id": "t3k-93940",
+      "titulo": "Analog Man King of Tone · RED, YELLOW e ambos",
+      "marca": "Analog Man",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo",
+        "Baixo",
+        "Médio"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Guitarra",
+      "criador": "jroobz",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Seis modelos A2 do overdrive de dois lados com chaves internas na configuração original. Há boosts do lado amarelo, três ajustes do vermelho e uma captura dos dois acionados juntos.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/analogman-king-of-tone-93940",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 143
+    },
+    {
+      "id": "t3k-47315",
+      "titulo": "MXR M80 Bass DI+ · Color e distorção",
+      "marca": "MXR",
+      "tipo": "Pedal",
+      "ganhos": [
+        "Limpo"
+      ],
+      "cadeia": "Pedal isolado",
+      "instrumento": "Baixo",
+      "criador": "basster",
+      "licenca": "T3K",
+      "arquiteturas": [
+        "A2"
+      ],
+      "nota": "Seis modelos A2 do pré de baixo, quatro com Color em diferentes equalizações e dois com distorção e blend. Compare a opção Color com EQ ao meio e a versão com saturação.",
+      "fonte": "TONE3000",
+      "url": "https://www.tone3000.com/tones/mxr-m80-bass-di-2025-47315",
+      "adicionadoEm": "2027-01-02",
+      "ordem": 144
     }
   ]
 }
